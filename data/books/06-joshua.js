@@ -186,7 +186,7 @@ window.NIVGUIDE.chapters.josh = {
         {
           phrase: 'But the Israelites were unfaithful',
           meaning: '그러나 이스라엘 자손이 신실하지 못하여',
-          nuance: '개역개정은 “이스라엘 자손들이 여호와께 범죄하였으니”입니다. NIV의 <b>unfaithful</b>은 “신실하지 못했다”입니다. 한 사람 아간의 행동이 온 백성의 문장이 됩니다. 공동체는 서로의 순종과 불순종을 함께 짊어지며, 그래서 이 장의 주어는 아간이 아니라 이스라엘입니다.'
+          nuance: '개역개정은 이스라엘이 바친 물건으로 범죄하였다고 전합니다. NIV의 <b>unfaithful</b>은 “신실하지 못했다”입니다. 한 사람 아간의 행동이 온 백성의 문장이 됩니다. 공동체는 서로의 순종과 불순종을 함께 짊어지며, 그래서 이 장의 주어는 아간이 아니라 이스라엘입니다.'
         },
         {
           phrase: 'I coveted them and took them',
@@ -510,12 +510,12 @@ window.NIVGUIDE.chapters.josh = {
         {
           phrase: 'The second lot came out for the tribe of Simeon',
           meaning: '둘째 제비는 시므온 지파에게 나왔더라',
-          nuance: '개역개정은 “둘째로 시므온 곧 시므온 자손 지파의 제비가 나왔으니”입니다. 시므온의 기업은 유다의 몫 안에 들어갑니다. NIV의 <b>came out</b>은 제비의 결과입니다. 큰 지파의 넉넉함이 작은 지파를 품는 것도 <b>분배의 한 모습</b>입니다.'
+          nuance: '개역개정도 시므온이 둘째 제비를 받았다고 전합니다. 시므온의 기업은 유다의 몫 안에 들어갑니다. NIV의 <b>came out</b>은 제비의 결과입니다. 큰 지파의 넉넉함이 작은 지파를 품는 것도 <b>분배의 한 모습</b>입니다.'
         },
         {
           phrase: "because Judah's portion was more than they needed",
           meaning: '유다의 몫이 그들에게 넉넉하였으므로',
-          nuance: '개역개정은 “유다 자손의 몫이 그들의 너무 넉넉함으로”입니다. 성경은 시므온이 유다 안에 흩어진 이유를 숨기지 않습니다. NIV의 <b>more than they needed</b>는 “필요 이상”입니다. 하나님이 넘치게 주신 것은 <b>나누라고 주신 것</b>입니다.'
+          nuance: '개역개정은 유다의 몫이 시므온에게 너무 많았다고 옮깁니다. 성경은 시므온이 유다 안에 흩어진 이유를 숨기지 않습니다. NIV의 <b>more than they needed</b>는 “필요 이상”입니다. 하나님이 넘치게 주신 것은 <b>나누라고 주신 것</b>입니다.'
         },
         {
           phrase: 'an inheritance among them',
@@ -536,7 +536,7 @@ window.NIVGUIDE.chapters.josh = {
         {
           phrase: 'designate the cities of refuge',
           meaning: '도피성을 지정하라',
-          nuance: '개역개정은 “도피성을 정하여”입니다. NIV의 <b>refuge</b>는 “피난처”입니다. 하나님은 정의를 세우는 동시에 실수를 구별하시고 보호하십니다. 누구나 실수하는 존재임을 인정하시는 데서 이 제도가 시작됩니다.'
+          nuance: '개역개정은 “도피성을 택하고”입니다. NIV의 <b>refuge</b>는 “피난처”입니다. 하나님은 정의를 세우는 동시에 실수를 구별하시고 보호하십니다. 누구나 실수하는 존재임을 인정하시는 데서 이 제도가 시작됩니다.'
         },
         {
           phrase: 'accidentally and unintentionally',
@@ -568,7 +568,7 @@ window.NIVGUIDE.chapters.josh = {
         {
           phrase: 'out of their own inheritance',
           meaning: '자기들의 기업 중에서',
-          nuance: '개역개정은 “자기들의 기업 중에서”입니다. 각 지파가 자기 땅에서 성읍과 초장을 떼어 레위인에게 줍니다. NIV의 <b>their own</b>은 “자기 자신의”입니다. 땅이 없는 지파를 위해 <b>자기 몫을 떼어 놓는 일</b>이 이스라엘의 예배를 가능하게 했습니다.'
+          nuance: '개역개정은 “자기들의 기업에서”입니다. 각 지파가 자기 땅에서 성읍과 초장을 떼어 레위인에게 줍니다. NIV의 <b>their own</b>은 “자기 자신의”입니다. 땅이 없는 지파를 위해 <b>자기 몫을 떼어 놓는 일</b>이 이스라엘의 예배를 가능하게 했습니다.'
         },
         {
           phrase: 'every one was fulfilled',
@@ -627,7 +627,7 @@ window.NIVGUIDE.chapters.josh = {
         {
           phrase: 'not one of all the good promises has failed',
           meaning: '너희에게 한 그 선한 말씀이 하나도 틀리지 않았느니라',
-          nuance: '개역개정은 “너희에게 한 그 선한 말씀이 하나도 그른 것이 없었느니라”입니다. NIV의 <b>failed</b>는 “빗나가 실패하다”입니다. 여호수아는 사실을 증언하고, 그 사실로 자기 경고를 무겁게 만듭니다. 신실하신 하나님이 계셨던 만큼, 떠나는 날의 결과도 가볍지 않습니다.'
+          nuance: '개역개정은 “모든 선한 말씀이 하나도 틀리지 아니하였느니라”입니다. NIV의 <b>failed</b>는 “빗나가 실패하다”입니다. 여호수아는 사실을 증언하고, 그 사실로 자기 경고를 무겁게 만듭니다. 신실하신 하나님이 계셨던 만큼, 떠나는 날의 결과도 가볍지 않습니다.'
         }
       ],
       commentary: '23장은 여호수아의 마지막 설교 중 첫 번째입니다. 그는 쉼이 주어진 뒤 오래 지나서 장로들과 지휘관과 재판관들을 부릅니다. 먼저 하나님의 신실하심을 증언하고, 이어서 말씀을 지키라고 권합니다. 그리고 이방 민족과 결혼하거나 그 신을 따르지 말라고 경고합니다. 평안한 때가 가장 위험한 때일 수 있습니다. 하나님의 신실하심을 아는 사람에게는 <b>붙드는 책임</b>이 따릅니다. 여호수아는 그 책임을 백성의 손에 쥐여 주고 물러섭니다.',

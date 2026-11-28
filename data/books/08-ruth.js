@@ -23,7 +23,7 @@ window.NIVGUIDE.chapters.ruth = {
         {
           phrase: 'May the LORD deal with me, be it ever so severely',
           meaning: '여호와께서 나를 벌하시되 심하게 하실지라도',
-          nuance: '개역개정은 “어머니를 떠나며 어머니를 따르지 아니하면 여호와께서 나를 벌하시고 또 더하시기를 원하노라”입니다. NIV의 <b>be it ever so severely</b>는 맹세의 마지막 문장입니다. 룻은 죽음이 둘을 갈라놓을 때까지를 조건으로 걸고 시어머니와 함께 갑니다.'
+          nuance: '개역개정은 “여호와께서 나를 벌하시며 더하시기를 원하노라”로 옮깁니다. NIV의 <b>be it ever so severely</b>는 맹세의 마지막 문장입니다. 룻은 죽음이 둘을 갈라놓을 때까지를 조건으로 걸고 시어머니와 함께 갑니다.'
         },
         {
           phrase: 'I went away full, but the LORD has brought me back empty',

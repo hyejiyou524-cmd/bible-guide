@@ -55,7 +55,7 @@ window.NIVGUIDE.chapters.judg = {
         {
           phrase: 'the LORD had compassion on them',
           meaning: '여호와께서 그들의 부르짖음으로 슬퍼하사',
-          nuance: '개역개정은 “여호와께서 그들이 압제와 억압을 인하여 탄식함으로 인하여 슬퍼하실 때에”입니다. NIV의 <b>compassion</b>은 “함께 아파함”입니다. 하나님은 노하시면서도 그 고통에 마음을 쓰십니다. 사사의 순환이 계속되는 이유는 백성이 착해서가 아니라 이 연민입니다.'
+          nuance: '개역개정은 여호와께서 그들의 탄식을 보시고 슬퍼하셨다고 전합니다. NIV의 <b>compassion</b>은 “함께 아파함”입니다. 하나님은 노하시면서도 그 고통에 마음을 쓰십니다. 사사의 순환이 계속되는 이유는 백성이 착해서가 아니라 이 연민입니다.'
         }
       ],
       commentary: '2장은 사사기의 서론입니다. 길갈에서 올라온 여호와의 천사가 보김에서 언약 위반을 지적하고, 백성은 목소리를 높여 웁니다. 그 뒤 여호수아의 죽음과 “여호와를 알지 못하는” 세대가 이어집니다. 바알과 아스다롯을 섬기고, 압제자가 오고, 부르짖으면 사사를 세우시고, 사사가 죽으면 다시 돌아섭니다. 하나님은 이민족을 남겨 두어 <b>순종을 시험하시는</b> 길을 택하십니다. 사사기는 배교와 연민이 교차하는 책입니다.',
@@ -272,7 +272,7 @@ window.NIVGUIDE.chapters.judg = {
         {
           phrase: 'he could bear Israel\'s misery no longer',
           meaning: '여호와께서 이스라엘의 고난을 참지 못하시더라',
-          nuance: '개역개정은 “여호와께서 이스라엘의 곤고를 인하여 마음에 근심하시더라”입니다. NIV의 <b>could bear ... no longer</b>는 “더는 견딜 수 없었다”입니다. 백성은 마음을 내려놓고 우상을 버리고 하나님을 섬깁니다. 하나님은 회개를 기다리시지만 회개보다 먼저 <b>마음이 움직이는</b> 분이십니다.'
+          nuance: '개역개정은 여호와께서 이스라엘의 고난 때문에 마음이 아프셨다고 전합니다. NIV의 <b>could bear ... no longer</b>는 “더는 견딜 수 없었다”입니다. 백성은 마음을 내려놓고 우상을 버리고 하나님을 섬깁니다. 하나님은 회개를 기다리시지만 회개보다 먼저 <b>마음이 움직이는</b> 분이십니다.'
         },
         {
           phrase: 'We have sinned',
@@ -299,7 +299,7 @@ window.NIVGUIDE.chapters.judg = {
         {
           phrase: 'whatever comes out of the door of my house',
           meaning: '내 집 문에서 무엇이든지 나를 맞으려 나오는 자',
-          nuance: '개역개정은 “내 집 문에서 나를 맞으려고 나오는 자는”입니다. 출정할 때 마당에서 개나 가축이 마주 나오는 일을 그는 가볍게 여겼습니다. 그러나 하나님 앞에서 가벼운 말은 무겁게 돌아옵니다. 입다는 이 서원을 스스로 지어 말합니다.'
+          nuance: '개역개정은 “나를 영접하러 나오는 자”라고 옮깁니다. 출정할 때 마당에서 개나 가축이 마주 나오는 일을 그는 가볍게 여겼습니다. 그러나 하나님 앞에서 가벼운 말은 무겁게 돌아옵니다. 입다는 이 서원을 스스로 지어 말합니다.'
         },
         {
           phrase: 'I have made a vow to the LORD that I cannot break',
@@ -327,7 +327,7 @@ window.NIVGUIDE.chapters.judg = {
         {
           phrase: 'I took my life in my hands',
           meaning: '내 생명을 돌보지 아니하고',
-          nuance: '개역개정은 “내가 생명을 위험에 두고 나아가서”입니다. 입다는 승리했지만 에브라임은 전장에 나오지 않고 도착해서 다툽니다. NIV의 <b>took my life in my hands</b>는 “목숨을 쥐고 나아갔다”는 관용 표현입니다. 훗날 다윗과 바울도 같은 말로 목숨을 걸 사역을 표현합니다.'
+          nuance: '개역개정은 “내 생명을 내 손에 두고”라고 옮깁니다. 입다는 승리했지만 에브라임은 전장에 나오지 않고 도착해서 다툽니다. NIV의 <b>took my life in my hands</b>는 “목숨을 쥐고 나아갔다”는 관용 표현입니다. 훗날 다윗과 바울도 같은 말로 목숨을 걸 사역을 표현합니다.'
         },
         {
           phrase: 'he judged Israel for eight years',
@@ -354,7 +354,7 @@ window.NIVGUIDE.chapters.judg = {
         {
           phrase: 'We have seen God!',
           meaning: '우리가 하나님을 보았구나',
-          nuance: '개역개정은 “우리가 하나님을 보았으니 반드시 죽으리로다”입니다. 마노아는 소제물을 받으시는 천사를 보고 두려워합니다. NIV의 외침은 하나님의 가까움을 죽음의 문턱에서 느낀 사람의 소리입니다. 아내의 차분한 대답만이 그들을 다시 일으킵니다.'
+          nuance: '개역개정은 “우리가 하나님을 보았으므로 죽으리로다”라고 옮깁니다. 마노아는 소제물을 받으시는 천사를 보고 두려워합니다. NIV의 외침은 하나님의 가까움을 죽음의 문턱에서 느낀 사람의 소리입니다. 아내의 차분한 대답만이 그들을 다시 일으킵니다.'
         },
         {
           phrase: 'the Spirit of the LORD began to stir him',
@@ -376,7 +376,7 @@ window.NIVGUIDE.chapters.judg = {
         {
           phrase: 'this was from the LORD',
           meaning: '이 일은 여호와께로 말미암은 것이나',
-          nuance: '개역개정은 “그 부모가 이 일이 여호와께서 일어나시므로 인함인 줄을 알지 못하니”입니다. 하나님은 삼손의 쓰라린 사모와 딤나의 결혼 너머에서 일하시고, 블레셋과 겨룰 기회를 마련하십니다. NIV의 <b>from the LORD</b>는 사람의 영웅담이 아니라 <b>하나님의 계획</b>임을 밝힙니다.'
+          nuance: '개역개정은 그 부모가 이 일이 여호와께로 말미암은 줄 알지 못하였다고 전합니다. 하나님은 삼손의 쓰라린 사모와 딤나의 결혼 너머에서 일하시고, 블레셋과 겨룰 기회를 마련하십니다. NIV의 <b>from the LORD</b>는 사람의 영웅담이 아니라 <b>하나님의 계획</b>임을 밝힙니다.'
         },
         {
           phrase: 'Out of the eater, something to eat',
@@ -435,7 +435,7 @@ window.NIVGUIDE.chapters.judg = {
         {
           phrase: 'he did not know that the LORD had left him',
           meaning: '여호와께서 떠나신 줄 알지 못하였더라',
-          nuance: '개역개정은 “여호와께서 자기에게서 떠나신 줄을 알지 못하였더라”입니다. 이 한 문장이 사사기에서 가장 무서운 문장입니다. NIV의 <b>did not know</b>는 무지입니다. 그는 어제처럼 일어나려 했지만 이미 그 연대가 사라진 뒤였습니다. 두려운 일은 떠나심만이 아니라 <b>그 사실을 모르는 것</b>입니다.'
+          nuance: '개역개정은 “여호와께서 자기에게서 떠나신 줄을 알지 못하였더라”입니다. 이 한 문장이 사사기에서 가장 무서운 문장입니다. NIV의 <b>did not know</b>는 무지입니다. 그는 어제처럼 일어나려 했지만 이미 힘의 뿌리가 잘린 뒤였습니다. 두려운 일은 떠나심만이 아니라 <b>그 사실을 모르는 것</b>입니다.'
         },
         {
           phrase: 'remember me',
