@@ -1,0 +1,113 @@
+# 성경 NIV 해설 · 창세기
+
+NIV 성경을 읽으며 보는 장별 해설 웹앱입니다. 기존 `deploy/bible-reading-2027/`(성경통독 · 연대기)과는 **별개의 독립 앱**이며, GitHub Pages에 그대로 올릴 수 있는 정적 사이트입니다.
+
+- **66권 1,189장 구조** — 구약 39권 929장 · 신약 27권 260장
+- **1단계 콘텐츠: 창세기 50장 전수** — 장마다 핵심 제목, NIV 핵심 영어 표현 2~3개(뜻 + 한국어 뉘앙스 풀이), 한국어 해설, 묵상 질문 2개
+- **읽기 체크 · 묵상 메모 · 이어보기** — `localStorage` 키 `bible-niv-guide:v1`
+- **테마 5종**(네이비 · 크림 · 세이지 · 라벤더 · 미니멀 블랙) × 라이트/다크, 글자 크기 3단계
+- **아이폰 홈 화면 추가** — `manifest.webmanifest`, `apple-touch-icon`
+
+## 파일 구조
+
+```
+bible-niv-guide/
+├── index.html                  앱 셸 (헤더 · 뷰 컨테이너 · 하단 탭 · 검색 레이어)
+├── manifest.webmanifest        PWA 매니페스트
+├── assets/
+│   ├── styles.css              디자인 토큰(테마 5종 · 다크) + 전체 스타일
+│   ├── app.js                  상태 · 라우터 · 화면 렌더링
+│   ├── icon-180.png            apple-touch-icon
+│   ├── icon-192.png
+│   └── icon-512.png
+├── data/
+│   ├── books.js                66권 메타데이터(한글/영문/약어/장 수/testament/ready)
+│   └── books/
+│       └── 01-genesis.js       창세기 50개 장 콘텐츠
+└── preview/                    390×844 모바일 뷰포트 검증 스크린샷
+```
+
+데이터는 전역 레지스트리로 등록됩니다.
+
+```js
+window.NIVGUIDE.books                 // 66권 메타 배열
+window.NIVGUIDE.chapters.gen          // { intro, chapters: [ {ch, title, expressions, commentary, questions} ] }
+```
+
+## 화면
+
+| 화면 | 경로 | 내용 |
+|---|---|---|
+| 홈 | `#/home` | 이어서 읽기(마지막 읽은 장), 진행률, 오늘의 한 장, 최근 묵상 |
+| 성경 66권 | `#/books` | 구약/신약 탭, 권 이름 검색, `5/50` · `준비 중` 구분 |
+| 장 목록 | `#/book/gen` | 창세기 소개 + 50장 그리드(읽음 표시) |
+| 해설 | `#/read/gen/3` | 핵심 표현 · 해설 · 묵상 질문 · 메모 · 읽기 체크 · 이전/다음 |
+| 내 묵상 | `#/notes` | 메모 모아 보기 |
+| 검색 | 헤더 돋보기 | 장 제목 · 영어 표현 · 해설 본문 검색 |
+
+## 새 권을 추가하는 방법
+
+1. `data/books/02-exodus.js` 처럼 파일을 만들고 `window.NIVGUIDE.chapters.exod = { intro, chapters: [...] }` 를 등록합니다.
+   - 각 장 형식은 `data/books/01-genesis.js` 의 한 항목과 같습니다.
+   - `expressions` 는 2~3개, 각 항목은 `phrase` / `meaning` / `nuance`.
+2. `index.html` 하단의 데이터 스크립트 목록에 한 줄을 추가합니다.
+   ```html
+   <script src="data/books/02-exodus.js"></script>
+   ```
+3. `data/books.js` 에서 해당 권의 `ready: true` 로 바꾸고 `file` 경로를 적습니다.
+
+앱은 `ready` 와 데이터 존재 여부를 함께 보고, 없으면 자동으로 **준비 중**으로 표시합니다.
+
+## 저작권
+
+- NIV 본문은 **수록하지 않습니다**. 각 장의 핵심 표현만 짧게 인용하고 한국어로 뉘앙스를 풀이합니다.
+- NIV는 Zondervan의 저작권이 있는 번역입니다. 본문은 독자가 자신의 NIV 성경이나 성경 앱으로 읽습니다. 해설 화면 하단에 BibleGateway NIV 본문 링크를 두었습니다.
+- 해설·묵상 질문은 이 앱을 위해 새로 작성한 한국어 글입니다.
+
+## 개인정보
+
+공개 배포를 전제로 실명·연락처·이메일·주소 등 개인정보를 넣지 않았습니다. 읽기 기록과 메모는 서버로 전송되지 않고 각 기기의 브라우저 저장소에만 남습니다.
+
+## 로컬에서 보기
+
+```bash
+cd deploy/bible-niv-guide
+python3 -m http.server 8000
+# http://localhost:8000
+```
+
+`file://` 로 열면 데이터 스크립트는 읽히지만, 홈 화면 추가·매니페스트 동작은 HTTP에서 확인하는 것이 정확합니다.
+
+## 검증 도구
+
+`dev/` 에 390×844 모바일 뷰포트 자동 검증 스크립트가 있습니다(Chromium/Playwright).
+
+```bash
+cd /workspace
+python3 deploy/bible-niv-guide/dev/verify_mobile.py   # 46개 검사, 스크린샷은 /tmp/niv-verify
+python3 deploy/bible-niv-guide/dev/screenshots.py      # preview/*.png 재생성
+```
+
+검사 항목: 66권 · 1,189장 합계, 창세기 50장 데이터 완결성(2~3개 표현·해설 길이·질문 2개), 66권/장 목록, 검색, 읽기 체크·메모 저장 및 새로고침 후 유지, 테마·다크·글자 크기, 준비 중 권 처리, 가로 스크롤 없음, 콘솔 오류 없음.
+
+## 미리보기 스크린샷
+
+| 파일 | 화면 |
+|---|---|
+| `preview/01-main.png` | 홈(이어서 읽기·진행률·오늘의 한 장) |
+| `preview/02-genesis.png` | 창세기 50장 목록 |
+| `preview/03-genesis-1.png` | 창세기 1장 해설 |
+| `preview/04-books.png` | 성경 66권 목록 |
+| `preview/05-genesis-1-questions.png` | 묵상 질문·메모·읽기 체크 |
+| `preview/06-genesis-50.png` | 창세기 50장 |
+| `preview/07-theme-menu.png` | 테마 고르기 |
+| `preview/08-theme-cream.png` | 크림 테마 |
+| `preview/09-dark.png` | 다크 모드 |
+| `preview/10-dark-reader.png` | 다크 모드 해설 |
+| `preview/11-search.png` | 검색 |
+| `preview/12-notes.png` | 내 묵상 |
+| `preview/13-full-chapter1.png` | 1장 전체(스크롤 전체) |
+
+## iPhone 홈 화면 추가
+
+Safari에서 페이지를 연 뒤 **공유 → 홈 화면에 추가**. 독립 실행 모드로 열리고, 상단 상태바와 하단 홈 인디케이터를 피한 안전 영역 레이아웃이 적용됩니다.
