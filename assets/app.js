@@ -48,6 +48,10 @@
     });
   }
   function pad2(n) { return String(n).padStart(2, '0'); }
+  /* 해설 본문은 <b>만 허용하고 나머지는 이스케이프한다 */
+  function rich(s) {
+    return esc(s).replace(/&lt;(\/?)b&gt;/g, '<$1b>');
+  }
   function bookOf(id) { for (var i = 0; i < BOOKS.length; i++) if (BOOKS[i].id === id) return BOOKS[i]; return null; }
   function bookIndex(id) { for (var i = 0; i < BOOKS.length; i++) if (BOOKS[i].id === id) return i; return -1; }
   function dataOf(id) { var d = CHAPTERS[id]; return d && d.chapters ? d : null; }
@@ -436,7 +440,7 @@
 
     /* commentary */
     html += '<section class="block"><div class="block-h"><span class="k">해설</span><span class="line"></span></div><div class="commentary">';
-    String(c.commentary).split(/\n\n+/).forEach(function (p) { if (p.trim()) html += '<p>' + esc(p.trim()) + '</p>'; });
+    String(c.commentary).split(/\n\n+/).forEach(function (p) { if (p.trim()) html += '<p>' + rich(p.trim()) + '</p>'; });
     html += '</div></section>';
 
     /* questions */
@@ -549,6 +553,8 @@
       '<button class="sr" data-jump="#/read/gen/1"><div class="sr-h"><b>창세기 1장</b><span>태초의 창조</span></div><p>가장 먼저 읽는 장</p></button>' +
       '<button class="sr" data-jump="#/read/exod/1"><div class="sr-h"><b>출애굽기 1장</b><span>고통 속의 백성</span></div><p>구원의 이야기 시작</p></button>' +
       '<button class="sr" data-jump="#/read/lev/1"><div class="sr-h"><b>레위기 1장</b><span>번제</span></div><p>거룩과 예배의 규례</p></button>' +
+      '<button class="sr" data-jump="#/read/num/6"><div class="sr-h"><b>민수기 6장</b><span>나실인과 축복</span></div><p>여호와는 네게 복을 주시고</p></button>' +
+      '<button class="sr" data-jump="#/read/deut/6"><div class="sr-h"><b>신명기 6장</b><span>쉐마</span></div><p>마음을 다해 사랑하라</p></button>' +
       '<button class="sr" data-jump="#/books"><div class="sr-h"><b>성경 66권</b><span>1,189장</span></div><p>권별 장 목록과 진행률</p></button>' +
       '<button class="sr" data-jump="#/notes"><div class="sr-h"><b>내 묵상</b><span></span></div><p>남긴 메모 모아 보기</p></button>';
     setTimeout(function () { var i = $('#searchInput'); if (i) i.focus(); }, 60);

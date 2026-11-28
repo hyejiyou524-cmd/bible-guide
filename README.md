@@ -1,9 +1,9 @@
-# 성경 가이드 · 창세기 · 출애굽기 · 레위기
+# 성경 가이드 · 모세오경 5권(창세기 · 출애굽기 · 레위기 · 민수기 · 신명기)
 
 NIV 성경을 읽으며 보는 장별 해설 웹앱입니다. 기존 `deploy/bible-reading-2027/`(성경통독 · 연대기)과는 **별개의 독립 앱**이며, GitHub Pages에 그대로 올릴 수 있는 정적 사이트입니다.
 
 - **66권 1,189장 구조** — 구약 39권 929장 · 신약 27권 260장
-- **콘텐츠: 창세기 50장 + 출애굽기 40장 + 레위기 27장 = 117장 전수** — 장마다 핵심 제목, NIV 핵심 영어 표현 2~3개(뜻 + 한국어 뉘앙스 풀이), 한국어 해설, 묵상 질문 2개
+- **콘텐츠: 모세오경 5권 187장 전수** — 창세기 50 + 출애굽기 40 + 레위기 27 + 민수기 36 + 신명기 34장. 장마다 핵심 제목, NIV 핵심 영어 표현 2~3개(뜻 + 한국어 뉘앙스 풀이), 한국어 해설, 구절이 붙은 묵상 질문 1~4개
 - **읽기 체크 · 묵상 메모 · 이어보기** — `localStorage` 키 `bible-niv-guide:v1`
 - **테마 5종**(네이비 · 크림 · 세이지 · 라벤더 · 미니멀 블랙) × 라이트/다크, 글자 크기 3단계
 - **아이폰 홈 화면 추가** — `manifest.webmanifest`, `apple-touch-icon`
@@ -25,7 +25,9 @@ bible-niv-guide/
 │   └── books/
 │       ├── 01-genesis.js       창세기 50개 장 콘텐츠
 │       ├── 02-exodus.js        출애굽기 40개 장 콘텐츠
-│       └── 03-leviticus.js     레위기 27개 장 콘텐츠
+│       ├── 03-leviticus.js     레위기 27개 장 콘텐츠
+│       ├── 04-numbers.js       민수기 36개 장 콘텐츠
+│       └── 05-deuteronomy.js   신명기 34개 장 콘텐츠
 └── preview/                    390×844 모바일 뷰포트 검증 스크린샷
 ```
 
@@ -36,6 +38,8 @@ window.NIVGUIDE.books                 // 66권 메타 배열
 window.NIVGUIDE.chapters.gen          // { intro, chapters: [ {ch, title, expressions, commentary, questions} ] }
 window.NIVGUIDE.chapters.exod         // 출애굽기 40장
 window.NIVGUIDE.chapters.lev          // 레위기 27장
+window.NIVGUIDE.chapters.num          // 민수기 36장
+window.NIVGUIDE.chapters.deut         // 신명기 34장
 ```
 
 ## 화면
@@ -45,7 +49,7 @@ window.NIVGUIDE.chapters.lev          // 레위기 27장
 | 홈 | `#/home` | 이어서 읽기(마지막 읽은 장), 진행률, 오늘의 한 장, 최근 묵상 |
 | 성경 66권 | `#/books` | 구약/신약 탭, 권 이름 검색, `5/50` · `준비 중` 구분 |
 | 장 목록 | `#/book/gen` | 창세기 소개 + 50장 그리드(읽음 표시) |
-| 해설 | `#/read/gen/3` | 핵심 표현 · 해설 · 묵상 질문 · 메모 · 읽기 체크 · 이전/다음 |
+| 해설 | `#/read/gen/3` | 핵심 표현 · 해설 · 묵상 질문(구절 표시) · 메모 · 읽기 체크 · 이전/다음 |
 | 내 묵상 | `#/notes` | 메모 모아 보기 |
 | 검색 | 헤더 돋보기 | 장 제목 · 영어 표현 · 해설 본문 검색 |
 
@@ -54,6 +58,7 @@ window.NIVGUIDE.chapters.lev          // 레위기 27장
 1. `data/books/04-numbers.js` 처럼 파일을 만들고 `window.NIVGUIDE.chapters.num = { intro, chapters: [...] }` 를 등록합니다.
    - 각 장 형식은 `data/books/01-genesis.js` 의 한 항목과 같습니다.
    - `expressions` 는 2~3개, 각 항목은 `phrase` / `meaning` / `nuance`.
+   - `questions` 는 장의 분량과 중요도에 따라 1~4개. 각 질문은 `(민 6:24-26)`처럼 구절 표시로 시작합니다.
 2. `index.html` 하단의 데이터 스크립트 목록에 한 줄을 추가합니다.
    ```html
    <script src="data/books/04-numbers.js"></script>
@@ -88,11 +93,11 @@ python3 -m http.server 8000
 
 ```bash
 cd /workspace
-python3 deploy/bible-niv-guide/dev/verify_mobile.py   # 64개 검사, 스크린샷은 /tmp/niv-verify
+python3 deploy/bible-niv-guide/dev/verify_mobile.py   # 84개 검사, 스크린샷은 /tmp/niv-verify
 python3 deploy/bible-niv-guide/dev/screenshots.py      # preview/*.png 재생성
 ```
 
-검사 항목: 66권 · 1,189장 합계, 창세기 50장·출애굽기 40장·레위기 27장 데이터 완결성(2~3개 표현·해설 길이·질문 2개), 66권/장 목록, 검색, 읽기 체크·메모 저장 및 새로고침 후 유지, 테마·다크·글자 크기, 준비 중 권 처리, 가로 스크롤 없음, 콘솔 오류 없음.
+검사 항목: 66권 · 1,189장 합계, 모세오경 5권 187장 데이터 완결성(2~3개 표현·해설 길이 220~350자·질문 1~4개·민수기/신명기 구절 표시), 66권/장 목록, 검색, 읽기 체크·메모 저장 및 새로고침 후 유지, 테마·다크·글자 크기, 준비 중 권 처리, 가로 스크롤 없음, 콘솔 오류 없음.
 
 ## 미리보기 스크린샷
 
@@ -108,6 +113,10 @@ python3 deploy/bible-niv-guide/dev/screenshots.py      # preview/*.png 재생성
 | `preview/06c-exodus-3.png` | 출애굽기 3장(떨기나무) |
 | `preview/06d-leviticus.png` | 레위기 27장 목록 |
 | `preview/06e-leviticus-16.png` | 레위기 16장(대속죄일) |
+| `preview/06f-numbers.png` | 민수기 36장 목록 |
+| `preview/06g-numbers-6.png` | 민수기 6장(나실인과 축복) |
+| `preview/06h-deuteronomy.png` | 신명기 34장 목록 |
+| `preview/06i-deuteronomy-6.png` | 신명기 6장(쉐마) |
 | `preview/07-theme-menu.png` | 테마 고르기 |
 | `preview/08-theme-cream.png` | 크림 테마 |
 | `preview/09-dark.png` | 다크 모드 |
