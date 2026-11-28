@@ -81,6 +81,18 @@
     for (var c = 1; c <= b.chapters; c++) if (!isRead(id, c)) return c;
     return 1;
   }
+  function openBooks() {
+    return BOOKS.filter(function (b) { return b.ready && dataOf(b.id); });
+  }
+  function openTotal() {
+    var n = 0; openBooks().forEach(function (b) { n += b.chapters; }); return n;
+  }
+  function openRead() {
+    var n = 0; openBooks().forEach(function (b) { n += readCount(b.id); }); return n;
+  }
+  function openLabel() {
+    return openBooks().map(function (b) { return b.ko; }).join('·');
+  }
   function fmtDate(iso) {
     if (!iso) return '';
     var d = new Date(iso);
@@ -197,7 +209,7 @@
     }
     var b0 = bookOf(r.id) || BOOKS[0];
     var sub = $('#brandSub');
-    if (sub) sub.textContent = r.name === 'reader' ? (b0.ko + ' ' + r.ch + '장') : '창세기 · 50장 해설';
+    if (sub) sub.textContent = r.name === 'reader' ? (b0.ko + ' ' + r.ch + '장') : (openLabel() + ' · ' + openTotal() + '장 해설');
   }
 
   /* ---------------- home ---------------- */
@@ -212,15 +224,14 @@
     }
     var chInfo = contBook ? chapterOf(contBook.id, contCh) : null;
     var bPct = contBook ? readCount(contBook.id) / contBook.chapters : 0;
-    var gens = dataOf('gen');
-
     var daySeed = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
+    var pool = [];
+    openBooks().forEach(function (ob) {
+      dataOf(ob.id).chapters.forEach(function (c) { pool.push({ b: ob, c: c, read: isRead(ob.id, c.ch) }); });
+    });
+    var unreadPool = pool.filter(function (x) { return !x.read; });
     var todays = null;
-    if (gens) {
-      var unread = gens.chapters.filter(function (c) { return !isRead('gen', c.ch); });
-      if (unread.length) todays = unread[daySeed % unread.length];
-      else todays = gens.chapters[daySeed % gens.chapters.length];
-    }
+    if (pool.length) todays = unreadPool.length ? unreadPool[daySeed % unreadPool.length] : pool[daySeed % pool.length];
 
     var html = '';
     if (contBook && chInfo) {
@@ -237,22 +248,22 @@
     }
     html += '<div class="stats">' +
       '<div class="stat-card"><b>' + totalRead() + '<small> / 1,189</small></b><span>읽은 장</span></div>' +
-      '<div class="stat-card"><b>' + (contBook ? readCount(contBook.id) : 0) + '<small> / 50</small></b><span>창세기 진행</span></div>' +
+      '<div class="stat-card"><b>' + (contBook ? readCount(contBook.id) : 0) + '<small> / ' + (contBook ? contBook.chapters : 0) + '</small></b><span>' + (contBook ? esc(contBook.ko) : '읽기') + ' 진행</span></div>' +
       '<div class="stat-card"><b>' + memoCount() + '</b><span>묵상 메모</span></div>' +
       '</div>';
 
     if (todays) {
-      html += '<div class="sec-head"><h2>오늘의 한 장</h2><span class="more">창세기 ' + todays.ch + '장</span></div>' +
-        '<a class="today-card" href="#/read/gen/' + todays.ch + '">' +
-        '<span class="t-mark">' + pad2(todays.ch) + '</span>' +
-        '<span><b>' + esc(todays.title) + '</b><span>창세기 ' + todays.ch + '장 · 핵심 표현 ' + todays.expressions.length + '개</span></span>' +
+      html += '<div class="sec-head"><h2>오늘의 한 장</h2><span class="more">' + esc(todays.b.ko) + ' ' + todays.c.ch + '장</span></div>' +
+        '<a class="today-card" href="#/read/' + todays.b.id + '/' + todays.c.ch + '">' +
+        '<span class="t-mark">' + pad2(todays.c.ch) + '</span>' +
+        '<span><b>' + esc(todays.c.title) + '</b><span>' + esc(todays.b.ko) + ' ' + todays.c.ch + '장 · 핵심 표현 ' + todays.c.expressions.length + '개</span></span>' +
         '<svg class="arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>' +
         '</a>';
     }
 
     html += '<div class="sec-head"><h2>성경 66권</h2><a class="more" href="#/books">전체 보기</a></div>' +
       '<div class="book2">' +
-      '<a class="mini-book" href="#/book/gen"><b>구약 39권</b><span>929장 · 창세기 50장 열림</span><span class="bar"><i style="width:' + (readCount('gen') / 50 * 100) + '%"></i></span></a>' +
+      '<a class="mini-book" href="#/book/gen"><b>구약 39권</b><span>929장 · ' + esc(openLabel()) + ' ' + openTotal() + '장 열림</span><span class="bar"><i style="width:' + (openTotal() ? openRead() / openTotal() * 100 : 0) + '%"></i></span></a>' +
       '<a class="mini-book" href="#/books"><b>신약 27권</b><span>260장 · 준비 중</span><span class="bar"><i style="width:0%"></i></span></a>' +
       '</div>';
 
@@ -283,7 +294,7 @@
     var box = $('#viewBooks');
     var list = BOOKS;
     var html = '<div class="book-head"><div class="eyebrow">Bible Library</div><h1>성경 66권 <small>1,189장</small></h1>' +
-      '<p>구약 39권 929장 · 신약 27권 260장. 지금은 <b>창세기 50장</b>의 해설이 열려 있고, 나머지 권은 순서대로 추가됩니다.</p></div>';
+      '<p>구약 39권 929장 · 신약 27권 260장. 지금은 <b>' + esc(openLabel()) + ' ' + openTotal() + '장</b>의 해설이 열려 있고, 나머지 권은 순서대로 추가됩니다.</p></div>';
 
     html += '<div class="seg" role="tablist" aria-label="구약 신약">' +
       '<button role="tab" data-test="old" aria-selected="' + (booksUI.testament === 'old') + '">구약<span class="n">39</span></button>' +
@@ -360,7 +371,7 @@
 
     if (!d) {
       html += '<div class="empty"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v4.5l3 1.8"/></svg></div>' +
-        '<b>' + esc(b.ko) + ' 해설은 준비 중입니다</b><p>창세기 50장 해설이 먼저 열려 있습니다.<br>나머지 권은 이어서 추가됩니다.</p>' +
+        '<b>' + esc(b.ko) + ' 해설은 준비 중입니다</b><p>' + esc(openLabel()) + ' ' + openTotal() + '장 해설이 열려 있습니다.<br>나머지 권은 이어서 추가됩니다.</p>' +
         '<a class="btn btn-ghost" href="#/book/gen">창세기 보기</a></div>';
     } else {
       html += '<div class="chgrid">';
@@ -509,7 +520,7 @@
     var total = totalRead();
     html += '<div class="stats" style="margin-bottom:14px">' +
       '<div class="stat-card"><b>' + total + '<small> / 1,189</small></b><span>읽은 장</span></div>' +
-      '<div class="stat-card"><b>' + readCount('gen') + '<small> / 50</small></b><span>창세기</span></div>' +
+      '<div class="stat-card"><b>' + openRead() + '<small> / ' + openTotal() + '</small></b><span>해설 열린 장</span></div>' +
       '<div class="stat-card"><b>' + arr.length + '</b><span>묵상 메모</span></div></div>';
 
     if (!arr.length) {
@@ -536,7 +547,9 @@
     $('#searchBody').innerHTML = '<div class="sr-hint">장 제목, NIV 영어 표현, 한국어 해설에서 찾습니다.</div>' +
       '<div class="sr-group">바로 가기</div>' +
       '<button class="sr" data-jump="#/read/gen/1"><div class="sr-h"><b>창세기 1장</b><span>태초의 창조</span></div><p>가장 먼저 읽는 장</p></button>' +
-      '<button class="sr" data-jump="#/book/gen"><div class="sr-h"><b>창세기 전체</b><span>50장</span></div><p>장 목록과 진행률</p></button>' +
+      '<button class="sr" data-jump="#/read/exod/1"><div class="sr-h"><b>출애굽기 1장</b><span>고통 속의 백성</span></div><p>구원의 이야기 시작</p></button>' +
+      '<button class="sr" data-jump="#/read/lev/1"><div class="sr-h"><b>레위기 1장</b><span>번제</span></div><p>거룩과 예배의 규례</p></button>' +
+      '<button class="sr" data-jump="#/books"><div class="sr-h"><b>성경 66권</b><span>1,189장</span></div><p>권별 장 목록과 진행률</p></button>' +
       '<button class="sr" data-jump="#/notes"><div class="sr-h"><b>내 묵상</b><span></span></div><p>남긴 메모 모아 보기</p></button>';
     setTimeout(function () { var i = $('#searchInput'); if (i) i.focus(); }, 60);
   }

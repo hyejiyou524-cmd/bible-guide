@@ -7,13 +7,13 @@
    ========================================================= */
 window.NIVGUIDE = window.NIVGUIDE || {};
 window.NIVGUIDE.chapters = window.NIVGUIDE.chapters || {};
-window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-28', version: 1 };
+window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-28', version: 2 };
 
 window.NIVGUIDE.books = [
   /* ---------- 구약 39권 ---------- */
   { id:'gen',   ko:'창세기',       en:'Genesis',        abbr:'창',   abbrEn:'Gen',   chapters:50,  testament:'old', ready:true,  file:'data/books/01-genesis.js' },
-  { id:'exod',  ko:'출애굽기',     en:'Exodus',         abbr:'출',   abbrEn:'Exod',  chapters:40,  testament:'old', ready:false },
-  { id:'lev',   ko:'레위기',       en:'Leviticus',      abbr:'레',   abbrEn:'Lev',   chapters:27,  testament:'old', ready:false },
+  { id:'exod',  ko:'출애굽기',     en:'Exodus',         abbr:'출',   abbrEn:'Exod',  chapters:40,  testament:'old', ready:true,  file:'data/books/02-exodus.js' },
+  { id:'lev',   ko:'레위기',       en:'Leviticus',      abbr:'레',   abbrEn:'Lev',   chapters:27,  testament:'old', ready:true,  file:'data/books/03-leviticus.js' },
   { id:'num',   ko:'민수기',       en:'Numbers',        abbr:'민',   abbrEn:'Num',   chapters:36,  testament:'old', ready:false },
   { id:'deut',  ko:'신명기',       en:'Deuteronomy',    abbr:'신',   abbrEn:'Deut',  chapters:34,  testament:'old', ready:false },
   { id:'josh',  ko:'여호수아',     en:'Joshua',         abbr:'수',   abbrEn:'Josh',  chapters:24,  testament:'old', ready:false },
