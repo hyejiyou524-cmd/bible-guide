@@ -1,9 +1,9 @@
-# 성경 가이드 · 모세오경 5권(창세기 · 출애굽기 · 레위기 · 민수기 · 신명기)
+# 성경 가이드 · 8권(창세기 · 출애굽기 · 레위기 · 민수기 · 신명기 · 여호수아 · 사사기 · 룻기)
 
 NIV 성경을 읽으며 보는 장별 해설 웹앱입니다. 기존 `deploy/bible-reading-2027/`(성경통독 · 연대기)과는 **별개의 독립 앱**이며, GitHub Pages에 그대로 올릴 수 있는 정적 사이트입니다.
 
 - **66권 1,189장 구조** — 구약 39권 929장 · 신약 27권 260장
-- **콘텐츠: 모세오경 5권 187장 전수** — 창세기 50 + 출애굽기 40 + 레위기 27 + 민수기 36 + 신명기 34장. 장마다 핵심 제목, NIV 핵심 영어 표현 2~3개(뜻 + 한국어 뉘앙스 풀이), 한국어 해설, 구절이 붙은 묵상 질문 1~4개
+- **콘텐츠: 8권 236장 전수** — 창세기 50 + 출애굽기 40 + 레위기 27 + 민수기 36 + 신명기 34 + 여호수아 24 + 사사기 21 + 룻기 4장. 장마다 핵심 제목, NIV 핵심 영어 표현 2~3개(뜻 + 한국어 뉘앙스 풀이), 한국어 해설(220~350자), 구절이 붙은 묵상 질문 1~4개
 - **읽기 체크 · 묵상 메모 · 이어보기** — `localStorage` 키 `bible-niv-guide:v1`
 - **테마 5종**(네이비 · 크림 · 세이지 · 라벤더 · 미니멀 블랙) × 라이트/다크, 글자 크기 3단계
 - **아이폰 홈 화면 추가** — `manifest.webmanifest`, `apple-touch-icon`
@@ -27,7 +27,10 @@ bible-niv-guide/
 │       ├── 02-exodus.js        출애굽기 40개 장 콘텐츠
 │       ├── 03-leviticus.js     레위기 27개 장 콘텐츠
 │       ├── 04-numbers.js       민수기 36개 장 콘텐츠
-│       └── 05-deuteronomy.js   신명기 34개 장 콘텐츠
+│       ├── 05-deuteronomy.js   신명기 34개 장 콘텐츠
+│       ├── 06-joshua.js        여호수아 24개 장 콘텐츠
+│       ├── 07-judges.js        사사기 21개 장 콘텐츠
+│       └── 08-ruth.js          룻기 4개 장 콘텐츠
 └── preview/                    390×844 모바일 뷰포트 검증 스크린샷
 ```
 
@@ -40,6 +43,9 @@ window.NIVGUIDE.chapters.exod         // 출애굽기 40장
 window.NIVGUIDE.chapters.lev          // 레위기 27장
 window.NIVGUIDE.chapters.num          // 민수기 36장
 window.NIVGUIDE.chapters.deut         // 신명기 34장
+window.NIVGUIDE.chapters.josh         // 여호수아 24장
+window.NIVGUIDE.chapters.judg         // 사사기 21장
+window.NIVGUIDE.chapters.ruth         // 룻기 4장
 ```
 
 ## 화면
@@ -93,11 +99,12 @@ python3 -m http.server 8000
 
 ```bash
 cd /workspace
-python3 deploy/bible-niv-guide/dev/verify_mobile.py   # 84개 검사, 스크린샷은 /tmp/niv-verify
+python3 deploy/bible-niv-guide/dev/verify_mobile.py   # 125개 검사, 스크린샷은 /tmp/niv-verify
+python3 deploy/bible-niv-guide/dev/check_data.py      # 데이터만 빠르게 전수 점검
 python3 deploy/bible-niv-guide/dev/screenshots.py      # preview/*.png 재생성
 ```
 
-검사 항목: 66권 · 1,189장 합계, 모세오경 5권 187장 데이터 완결성(2~3개 표현·해설 길이 220~350자·질문 1~4개·민수기/신명기 구절 표시), 66권/장 목록, 검색, 읽기 체크·메모 저장 및 새로고침 후 유지, 테마·다크·글자 크기, 준비 중 권 처리, 가로 스크롤 없음, 콘솔 오류 없음.
+검사 항목: 66권 · 1,189장 합계, 8권 236장 데이터 완결성(2~3개 표현·해설 길이 220~350자·질문 1~4개·모든 질문의 `(책 장:절)` 구절 표시), 66권/장 목록, 검색, 읽기 체크·메모 저장 및 새로고침 후 유지, 테마·다크·글자 크기, 준비 중 권(사무엘상) 처리, 가로 스크롤 없음, 콘솔 오류 없음.
 
 ## 미리보기 스크린샷
 
@@ -117,6 +124,12 @@ python3 deploy/bible-niv-guide/dev/screenshots.py      # preview/*.png 재생성
 | `preview/06g-numbers-6.png` | 민수기 6장(나실인과 축복) |
 | `preview/06h-deuteronomy.png` | 신명기 34장 목록 |
 | `preview/06i-deuteronomy-6.png` | 신명기 6장(쉐마) |
+| `preview/06j-joshua.png` | 여호수아 24장 목록 |
+| `preview/06k-joshua-6.png` | 여호수아 6장(여리고) |
+| `preview/06l-judges.png` | 사사기 21장 목록 |
+| `preview/06m-judges-16.png` | 사사기 16장(삼손과 들릴라) |
+| `preview/06n-ruth.png` | 룻기 4장 목록 |
+| `preview/06o-ruth-1.png` | 룻기 1장(룻의 고백) |
 | `preview/07-theme-menu.png` | 테마 고르기 |
 | `preview/08-theme-cream.png` | 크림 테마 |
 | `preview/09-dark.png` | 다크 모드 |

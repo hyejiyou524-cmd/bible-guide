@@ -97,10 +97,11 @@
   function openLabel() {
     return openBooks().map(function (b) { return b.ko; }).join('·');
   }
-  /* 헤더 부제: 다섯 권이 열리면 목록 대신 짧은 이름으로 한 줄을 지킨다 */
+  /* 헤더 부제: 여섯 권 이상이 열리면 목록 대신 짧은 이름으로 한 줄을 지킨다 */
   function openSubLabel() {
     var ob = openBooks().map(function (b) { return b.id; }).join(',');
     if (ob === 'gen,exod,lev,num,deut') return '모세오경 5권 · ' + openTotal() + '장 해설';
+    if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth') return '창세기~룻기 8권 · ' + openTotal() + '장 해설';
     return openLabel() + ' · ' + openTotal() + '장 해설';
   }
   function fmtDate(iso) {

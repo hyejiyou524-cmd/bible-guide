@@ -7,7 +7,7 @@
    ========================================================= */
 window.NIVGUIDE = window.NIVGUIDE || {};
 window.NIVGUIDE.chapters = window.NIVGUIDE.chapters || {};
-window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-29', version: 3 };
+window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-29', version: 4 };
 
 window.NIVGUIDE.books = [
   /* ---------- 구약 39권 ---------- */
@@ -16,9 +16,9 @@ window.NIVGUIDE.books = [
   { id:'lev',   ko:'레위기',       en:'Leviticus',      abbr:'레',   abbrEn:'Lev',   chapters:27,  testament:'old', ready:true,  file:'data/books/03-leviticus.js' },
   { id:'num',   ko:'민수기',       en:'Numbers',        abbr:'민',   abbrEn:'Num',   chapters:36,  testament:'old', ready:true,  file:'data/books/04-numbers.js' },
   { id:'deut',  ko:'신명기',       en:'Deuteronomy',    abbr:'신',   abbrEn:'Deut',  chapters:34,  testament:'old', ready:true,  file:'data/books/05-deuteronomy.js' },
-  { id:'josh',  ko:'여호수아',     en:'Joshua',         abbr:'수',   abbrEn:'Josh',  chapters:24,  testament:'old', ready:false },
-  { id:'judg',  ko:'사사기',       en:'Judges',         abbr:'삿',   abbrEn:'Judg',  chapters:21,  testament:'old', ready:false },
-  { id:'ruth',  ko:'룻기',         en:'Ruth',           abbr:'룻',   abbrEn:'Ruth',  chapters:4,   testament:'old', ready:false },
+  { id:'josh',  ko:'여호수아',     en:'Joshua',         abbr:'수',   abbrEn:'Josh',  chapters:24,  testament:'old', ready:true,  file:'data/books/06-joshua.js' },
+  { id:'judg',  ko:'사사기',       en:'Judges',         abbr:'삿',   abbrEn:'Judg',  chapters:21,  testament:'old', ready:true,  file:'data/books/07-judges.js' },
+  { id:'ruth',  ko:'룻기',         en:'Ruth',           abbr:'룻',   abbrEn:'Ruth',  chapters:4,   testament:'old', ready:true,  file:'data/books/08-ruth.js' },
   { id:'1sam',  ko:'사무엘상',     en:'1 Samuel',       abbr:'삼상', abbrEn:'1 Sam', chapters:31,  testament:'old', ready:false },
   { id:'2sam',  ko:'사무엘하',     en:'2 Samuel',       abbr:'삼하', abbrEn:'2 Sam', chapters:24,  testament:'old', ready:false },
   { id:'1kgs',  ko:'열왕기상',     en:'1 Kings',        abbr:'왕상', abbrEn:'1 Kgs', chapters:22,  testament:'old', ready:false },
