@@ -1,6 +1,6 @@
 {
-  "name": "성경 NIV 해설",
-  "short_name": "NIV 해설",
+  "name": "성경 가이드",
+  "short_name": "성경 가이드",
   "description": "NIV 성경을 읽으며 보는 장별 해설. 핵심 영어 표현과 뉘앙스, 한국어 해설, 묵상 질문. 66권 1,189장.",
   "lang": "ko",
   "dir": "ltr",
