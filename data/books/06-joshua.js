@@ -52,7 +52,7 @@ window.NIVGUIDE.chapters.josh = {
         {
           phrase: 'show kindness to my family',
           meaning: '내 가족에게 은혜를 베풀라',
-          nuance: '개역개정은 “우리 아버지의 집에 은혜를 베푸시고”입니다. NIV의 <b>kindness</b>는 히브리어 헤세드, 곧 언약적인 사랑입니다. 라합은 자기 집을 살려 달라고 청하면서 그 은혜를 이미 자기 집에 베풀었다고 말합니다. 은혜를 먼저 받은 마음은 <b>가족의 구원</b>을 향합니다.'
+          nuance: '개역개정은 “우리 아버지의 집에 은혜를 베푸시고”입니다. NIV의 <b>kindness</b>는 히브리어 헤세드, 곧 언약적인 사랑입니다. 라합은 자기 집을 살려 달라고 청하면서, 자기가 정탐꾼들에게 이미 은혜를 베풀었다고 말합니다. 은혜를 먼저 받은 마음은 <b>가족의 구원</b>을 향합니다.'
         },
         {
           phrase: 'tied this scarlet cord in the window',
@@ -113,7 +113,7 @@ window.NIVGUIDE.chapters.josh = {
         {
           phrase: 'so that all the peoples of the earth may know',
           meaning: '땅의 모든 백성으로 하여금 알게 하려 함이라',
-          nuance: '개역개정은 “땅의 모든 백성이 여호와의 손이 강하심을 알게 하려 함이라”입니다. NIV의 <b>all the peoples</b>는 시야를 이스라엘 밖으로 넓힙니다. 기념비는 자기 위로가 아니라 <b>열방을 향한 증언</b>이며, 그다음 문장은 “너희도 항상 여호와를 경외하라”입니다.'
+          nuance: '개역개정은 “땅의 모든 백성이 여호와의 손이 강하심을 알게 하려 함이라”입니다. NIV의 <b>all the peoples</b>는 시야를 이스라엘 밖으로 넓힙니다. 기념비는 자기 위로가 아니라 <b>열방을 향한 증언</b>이며, 그다음 문장은 온 땅이 여호와의 손을 알고 이스라엘도 그를 경외하게 되기를 바라는 기도입니다.'
         }
       ],
       commentary: '4장은 돌 열둘의 장입니다. 지파마다 한 사람씩 요단 가운데서 돌을 가져와 길갈에 세웁니다. 요단 가운데에도 열둘을 두어 제사장들의 발이 머문 자리를 표시합니다. 백성은 그날 열방 가운데 높임을 받습니다. 하나님은 큰일을 하시고, 그다음에 <b>기억할 수 있는 것</b>을 남겨 주십니다. 기념은 지나간 감동을 붙드는 일이 아니라 다음 세대의 질문에 답할 자리를 만드는 일입니다. 돌 하나가 <b>이야기 하나</b>를 이어받습니다.',
@@ -242,7 +242,7 @@ window.NIVGUIDE.chapters.josh = {
         {
           phrase: 'make a treaty with us',
           meaning: '우리와 언약을 맺으소서',
-          nuance: '개역개정은 “우리와 언약을 맺으소서”입니다. 기브온 사람들은 해진 신발과 기운 자루와 곰팡이 난 떡을 가져와 먼 나라에서 온 것처럼 꾸밉니다. NIV의 <b>treaty</b>는 “조약”입니다. 그들은 하나님을 속이려 한 것이 아니라 <b>하나님의 사람들을 속인</b> 것입니다.'
+          nuance: '개역개정은 “우리와 언약을 맺으소서”입니다. 기브온 사람들은 해진 신발과 낡은 자루와 곰팡이 난 떡을 가져와 먼 나라에서 온 것처럼 꾸밉니다. NIV의 <b>treaty</b>는 “조약”입니다. 그들은 하나님을 속이려 한 것이 아니라 <b>하나님의 사람들을 속인</b> 것입니다.'
         },
         {
           phrase: 'did not inquire of the LORD',
@@ -303,7 +303,7 @@ window.NIVGUIDE.chapters.josh = {
         {
           phrase: 'hamstring their horses and burn their chariots',
           meaning: '그들의 말의 뒷발 힘줄을 끊고 병거를 불사르라',
-          nuance: '개역개정은 “말들의 뒷발의 힘줄을 끊고 병거들을 불사르라”입니다. 이상하게 들리지만 이는 신명기 17장의 규례를 따른 것입니다. 하나님은 이스라엘이 <b>군사력이 아니라 그분을</b> 의지하기를 원하십니다. 이김 다음에 승리의 도구를 내려놓게 하십니다.'
+          nuance: '개역개정은 “말들의 뒷발의 힘줄을 끊고 병거들을 불사르라”입니다. 이상하게 들리지만 이는 왕이 말을 많이 두지 말라 하신 신명기 17장의 정신과 닿아 있습니다. 하나님은 이스라엘이 <b>군사력이 아니라 그분을</b> 의지하기를 원하십니다. 이김 다음에 승리의 도구를 내려놓게 하십니다.'
         },
         {
           phrase: 'he left nothing undone of all that the LORD commanded',
@@ -383,7 +383,7 @@ window.NIVGUIDE.chapters.josh = {
         {
           phrase: 'here I am today, eighty-five years old',
           meaning: '이제 오늘날 내가 여든다섯 살이 되었습니다',
-          nuance: '개역개정은 “이제 오늘날 내가 여든다섯 세 살이 되었습니다”입니다. NIV는 나이를 숨기지 않고 <b>today</b>와 나란히 놓습니다. 사십오 년이 지났지만 모세에게 들은 약속은 식지 않았습니다. 하나님의 약속은 사람의 나이보다 오래갑니다.'
+          nuance: '개역개정은 “이제 오늘날 내가 여든다섯 살이 되었습니다”입니다. NIV는 나이를 숨기지 않고 <b>today</b>와 나란히 놓습니다. 사십오 년이 지났지만 모세에게 들은 약속은 식지 않았습니다. 하나님의 약속은 사람의 나이보다 오래갑니다.'
         },
         {
           phrase: 'I am still as strong today as the day Moses sent me out',
@@ -567,7 +567,7 @@ window.NIVGUIDE.chapters.josh = {
         },
         {
           phrase: 'out of their own inheritance',
-          meaning: '자기들의 기업 중에서',
+          meaning: '자기들의 기업에서',
           nuance: '개역개정은 “자기들의 기업에서”입니다. 각 지파가 자기 땅에서 성읍과 초장을 떼어 레위인에게 줍니다. NIV의 <b>their own</b>은 “자기 자신의”입니다. 땅이 없는 지파를 위해 <b>자기 몫을 떼어 놓는 일</b>이 이스라엘의 예배를 가능하게 했습니다.'
         },
         {
