@@ -102,6 +102,7 @@
     var ob = openBooks().map(function (b) { return b.id; }).join(',');
     if (ob === 'gen,exod,lev,num,deut') return '모세오경 5권 · ' + openTotal() + '장 해설';
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth') return '창세기~룻기 8권 · ' + openTotal() + '장 해설';
+    if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam') return '창세기~사무엘하 10권 · ' + openTotal() + '장 해설';
     return openLabel() + ' · ' + openTotal() + '장 해설';
   }
   function fmtDate(iso) {
