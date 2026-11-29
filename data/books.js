@@ -7,7 +7,7 @@
    ========================================================= */
 window.NIVGUIDE = window.NIVGUIDE || {};
 window.NIVGUIDE.chapters = window.NIVGUIDE.chapters || {};
-window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-29', version: 10 };
+window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-29', version: 11 };
 
 window.NIVGUIDE.books = [
   /* ---------- 구약 39권 ---------- */
