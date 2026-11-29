@@ -1,9 +1,9 @@
-# 성경 가이드 · 14권(창세기 · 출애굽기 · 레위기 · 민수기 · 신명기 · 여호수아 · 사사기 · 룻기 · 사무엘상 · 사무엘하 · 열왕기상 · 열왕기하 · 역대상 · 역대하)
+# 성경 가이드 · 17권(창세기 · 출애굽기 · 레위기 · 민수기 · 신명기 · 여호수아 · 사사기 · 룻기 · 사무엘상 · 사무엘하 · 열왕기상 · 열왕기하 · 역대상 · 역대하 · 에스라 · 느헤미야 · 에스더)
 
 NIV 성경을 읽으며 보는 장별 해설 웹앱입니다. 기존 `deploy/bible-reading-2027/`(성경통독 · 연대기)과는 **별개의 독립 앱**이며, GitHub Pages에 그대로 올릴 수 있는 정적 사이트입니다.
 
 - **66권 1,189장 구조** — 구약 39권 929장 · 신약 27권 260장
-- **콘텐츠: 14권 403장 전수** — 창세기 50 + 출애굽기 40 + 레위기 27 + 민수기 36 + 신명기 34 + 여호수아 24 + 사사기 21 + 룻기 4 + 사무엘상 31 + 사무엘하 24 + 열왕기상 22 + 열왕기하 25 + 역대상 29 + 역대하 36장. 장마다 핵심 제목, NIV 핵심 영어 표현 2~3개(뜻 + 한국어 뉘앙스 풀이), 한국어 해설(220~350자), 구절이 붙은 묵상 질문 1~4개
+- **콘텐츠: 17권 436장 전수** — 창세기 50 + 출애굽기 40 + 레위기 27 + 민수기 36 + 신명기 34 + 여호수아 24 + 사사기 21 + 룻기 4 + 사무엘상 31 + 사무엘하 24 + 열왕기상 22 + 열왕기하 25 + 역대상 29 + 역대하 36 + 에스라 10 + 느헤미야 13 + 에스더 10장. 장마다 핵심 제목, NIV 핵심 영어 표현 2~3개(뜻 + 한국어 뉘앙스 풀이), 한국어 해설(220~350자), 구절이 붙은 묵상 질문 1~4개
 - **읽기 체크 · 묵상 메모 · 이어보기** — `localStorage` 키 `bible-niv-guide:v1`
 - **테마 5종**(네이비 · 크림 · 세이지 · 라벤더 · 미니멀 블랙) × 라이트/다크, 글자 크기 3단계
 - **아이폰 홈 화면 추가** — `manifest.webmanifest`, `apple-touch-icon`
@@ -36,7 +36,10 @@ bible-niv-guide/
 │       ├── 11-1kings.js        열왕기상 22개 장 콘텐츠
 │       ├── 12-2kings.js        열왕기하 25개 장 콘텐츠
 │       ├── 13-1chronicles.js   역대상 29개 장 콘텐츠
-│       └── 14-2chronicles.js   역대하 36개 장 콘텐츠
+│       ├── 14-2chronicles.js   역대하 36개 장 콘텐츠
+│       ├── 15-ezra.js          에스라 10개 장 콘텐츠
+│       ├── 16-nehemiah.js      느헤미야 13개 장 콘텐츠
+│       └── 17-esther.js        에스더 10개 장 콘텐츠
 └── preview/                    390×844 모바일 뷰포트 검증 스크린샷
 ```
 
@@ -58,6 +61,9 @@ window.NIVGUIDE.chapters['1kgs']      // 열왕기상 22장
 window.NIVGUIDE.chapters['2kgs']      // 열왕기하 25장
 window.NIVGUIDE.chapters['1chr']      // 역대상 29장
 window.NIVGUIDE.chapters['2chr']      // 역대하 36장
+window.NIVGUIDE.chapters.ezra         // 에스라 10장
+window.NIVGUIDE.chapters.neh          // 느헤미야 13장
+window.NIVGUIDE.chapters.esth         // 에스더 10장
 ```
 
 ## 화면
@@ -111,12 +117,12 @@ python3 -m http.server 8000
 
 ```bash
 cd /workspace
-python3 deploy/bible-niv-guide/dev/verify_mobile.py   # 219개 검사, 스크린샷은 /tmp/niv-verify
+python3 deploy/bible-niv-guide/dev/verify_mobile.py   # 262개 검사, 스크린샷은 /tmp/niv-verify
 python3 deploy/bible-niv-guide/dev/check_data.py      # 데이터만 빠르게 전수 점검
 python3 deploy/bible-niv-guide/dev/screenshots.py      # preview/*.png 재생성
 ```
 
-검사 항목: 66권 · 1,189장 합계, 14권 403장 데이터 완결성(2~3개 표현·해설 길이 220~350자·질문 1~4개·모든 질문의 `(책 장:절)` 구절 표시), 66권/장 목록, 검색, 읽기 체크·메모 저장 및 새로고침 후 유지, 테마·다크·글자 크기, 준비 중 권(에스라) 처리, 가로 스크롤 없음, 콘솔 오류 없음.
+검사 항목: 66권 · 1,189장 합계, 17권 436장 데이터 완결성(2~3개 표현·해설 길이 220~350자·질문 1~4개·모든 질문의 `(책 장:절)` 구절 표시), 66권/장 목록, 검색, 읽기 체크·메모 저장 및 새로고침 후 유지, 테마·다크·글자 크기, 준비 중 권(욥기) 처리, 가로 스크롤 없음, 콘솔 오류 없음.
 
 ## 미리보기 스크린샷
 
@@ -162,6 +168,12 @@ python3 deploy/bible-niv-guide/dev/screenshots.py      # preview/*.png 재생성
 | `preview/07g-2chronicles-7.png` | 역대하 7장(봉헌과 7:14) |
 | `preview/07h-2chronicles-20.png` | 역대하 20장(찬양이 앞장선 전쟁) |
 | `preview/07i-2chronicles-36.png` | 역대하 36장(칠십 년과 고레스) |
+| `preview/16-ezra.png` | 에스라 10장 목록 |
+| `preview/16b-ezra-7.png` | 에스라 7장(율법을 연구하고 준행하며) |
+| `preview/16c-nehemiah.png` | 느헤미야 13장 목록 |
+| `preview/16d-nehemiah-8.png` | 느헤미야 8장(수문 앞 광장의 율법 낭독) |
+| `preview/16e-esther.png` | 에스더 10장 목록 |
+| `preview/16f-esther-4.png` | 에스더 4장(이 때를 위함이 아니냐) |
 | `preview/07-theme-menu.png` | 테마 고르기 |
 | `preview/08-theme-cream.png` | 크림 테마 |
 | `preview/09-dark.png` | 다크 모드 |
