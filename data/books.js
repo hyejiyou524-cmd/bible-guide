@@ -7,7 +7,7 @@
    ========================================================= */
 window.NIVGUIDE = window.NIVGUIDE || {};
 window.NIVGUIDE.chapters = window.NIVGUIDE.chapters || {};
-window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-29', version: 7 };
+window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-29', version: 8 };
 
 window.NIVGUIDE.books = [
   /* ---------- 구약 39권 ---------- */
@@ -28,7 +28,7 @@ window.NIVGUIDE.books = [
   { id:'ezra',  ko:'에스라',       en:'Ezra',           abbr:'스',   abbrEn:'Ezra',  chapters:10,  testament:'old', ready:true,  file:'data/books/15-ezra.js' },
   { id:'neh',   ko:'느헤미야',     en:'Nehemiah',       abbr:'느',   abbrEn:'Neh',   chapters:13,  testament:'old', ready:true,  file:'data/books/16-nehemiah.js' },
   { id:'esth',  ko:'에스더',       en:'Esther',         abbr:'에',   abbrEn:'Esth',  chapters:10,  testament:'old', ready:true,  file:'data/books/17-esther.js' },
-  { id:'job',   ko:'욥기',         en:'Job',            abbr:'욥',   abbrEn:'Job',   chapters:42,  testament:'old', ready:false },
+  { id:'job',   ko:'욥기',         en:'Job',            abbr:'욥',   abbrEn:'Job',   chapters:42,  testament:'old', ready:true,  file:'data/books/18-job.js' },
   { id:'ps',    ko:'시편',         en:'Psalms',         abbr:'시',   abbrEn:'Ps',    chapters:150, testament:'old', ready:false },
   { id:'prov',  ko:'잠언',         en:'Proverbs',       abbr:'잠',   abbrEn:'Prov',  chapters:31,  testament:'old', ready:false },
   { id:'eccl',  ko:'전도서',       en:'Ecclesiastes',   abbr:'전',   abbrEn:'Eccl',  chapters:12,  testament:'old', ready:false },
