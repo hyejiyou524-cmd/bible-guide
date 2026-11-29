@@ -408,7 +408,7 @@
       });
       html += '</div>';
       if (partial) {
-        html += '<div class="empty" style="padding:16px 8px 4px"><b>' + (b.chapters - avail) + '장은 준비 중입니다</b>' +
+        html += '<div class="empty" style="padding:16px 8px 4px"><b>나머지 ' + (b.chapters - avail) + '장은 준비 중입니다</b>' +
           '<p>' + esc(b.ko) + ' ' + (avail + 1) + '~' + b.chapters + '장 해설은 다음 단계에서 이어서 추가됩니다.<br>지금은 ' + avail + '장까지 열려 있습니다.</p></div>';
       }
     }
