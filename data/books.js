@@ -7,7 +7,7 @@
    ========================================================= */
 window.NIVGUIDE = window.NIVGUIDE || {};
 window.NIVGUIDE.chapters = window.NIVGUIDE.chapters || {};
-window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-29', version: 4 };
+window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-29', version: 5 };
 
 window.NIVGUIDE.books = [
   /* ---------- 구약 39권 ---------- */
@@ -21,8 +21,8 @@ window.NIVGUIDE.books = [
   { id:'ruth',  ko:'룻기',         en:'Ruth',           abbr:'룻',   abbrEn:'Ruth',  chapters:4,   testament:'old', ready:true,  file:'data/books/08-ruth.js' },
   { id:'1sam',  ko:'사무엘상',     en:'1 Samuel',       abbr:'삼상', abbrEn:'1 Sam', chapters:31,  testament:'old', ready:true,  file:'data/books/09-1samuel.js' },
   { id:'2sam',  ko:'사무엘하',     en:'2 Samuel',       abbr:'삼하', abbrEn:'2 Sam', chapters:24,  testament:'old', ready:true,  file:'data/books/10-2samuel.js' },
-  { id:'1kgs',  ko:'열왕기상',     en:'1 Kings',        abbr:'왕상', abbrEn:'1 Kgs', chapters:22,  testament:'old', ready:false },
-  { id:'2kgs',  ko:'열왕기하',     en:'2 Kings',        abbr:'왕하', abbrEn:'2 Kgs', chapters:25,  testament:'old', ready:false },
+  { id:'1kgs',  ko:'열왕기상',     en:'1 Kings',        abbr:'왕상', abbrEn:'1 Kgs', chapters:22,  testament:'old', ready:true,  file:'data/books/11-1kings.js' },
+  { id:'2kgs',  ko:'열왕기하',     en:'2 Kings',        abbr:'왕하', abbrEn:'2 Kgs', chapters:25,  testament:'old', ready:true,  file:'data/books/12-2kings.js' },
   { id:'1chr',  ko:'역대상',       en:'1 Chronicles',   abbr:'대상', abbrEn:'1 Chr', chapters:29,  testament:'old', ready:false },
   { id:'2chr',  ko:'역대하',       en:'2 Chronicles',   abbr:'대하', abbrEn:'2 Chr', chapters:36,  testament:'old', ready:false },
   { id:'ezra',  ko:'에스라',       en:'Ezra',           abbr:'스',   abbrEn:'Ezra',  chapters:10,  testament:'old', ready:false },
