@@ -274,7 +274,7 @@ window.NIVGUIDE.chapters['ps'] = {
       ch: 17,
       title: '주의 날개 그늘, 잠에서 깨어 주의 형상',
       expressions: [
-        { phrase: 'my plea is just', meaning: '나의 정당한 기도(간구)를 들으소서', nuance: '개역개정은 “여호와여 정직함을 들으소서 나의 부르짖음에 주의하소서 거짓되지 않은 입술에서 나오는 내 기도에 귀를 기울이소서”입니다. NIV의 <b>just</b>는 재판에서 정당함을 주장하는 말입니다. 시는 법정 언어로 하나님께 나아갑니다.' },
+        { phrase: 'my plea is just', meaning: '여호와여 정직함을 들으소서', nuance: '개역개정은 “여호와여 정직함을 들으소서 나의 부르짖음에 주의하소서 거짓되지 않은 입술에서 나오는 내 기도에 귀를 기울이소서”입니다. NIV의 <b>just</b>는 재판에서 정당함을 주장하는 말입니다. 시는 법정 언어로 하나님께 나아갑니다.' },
         { phrase: 'hide me in the shadow of your wings', meaning: '주의 날개 그늘 아래에 감추사', nuance: '개역개정은 “나를 눈동자 같이 지키시고 주의 날개 그늘 아래에 감추사”입니다. NIV의 <b>shadow</b>는 빛을 가려 주는 그늘입니다. 보호가 강함이 아니라 덮음으로 그려집니다.' },
         { phrase: 'I will be satisfied with seeing your likeness', meaning: '내가 깨어 주의 형상을 보오매', nuance: '개역개정은 “나는 의롭게 되어 주의 얼굴을 보리니 깨어 있을 때에 주의 형상으로 만족하리이다”입니다. NIV의 <b>satisfied</b>는 배부름입니다. 이 시의 만족은 재산이나 승리가 아니라 얼굴입니다.' }
       ],
@@ -420,7 +420,7 @@ window.NIVGUIDE.chapters['ps'] = {
       ch: 26,
       title: '무죄한 손을 씻고, 주의 집을 사랑하는 마음',
       expressions: [
-        { phrase: 'Vindicate me, LORD', meaning: '여호와여 나를 판단하시며', nuance: '개역개정은 “여호와여 나를 판단하시며 나의 정직함을 살피소서”로 옮깁니다. NIV의 <b>vindicate</b>는 결백을 밝혀 달라는 법정 용어입니다. 자기 자랑이 아니라 결백을 하나님의 재판에 맡기는 일입니다.' },
+        { phrase: 'Vindicate me, LORD', meaning: '여호와여 나를 변호하소서', nuance: 'NIV의 <b>vindicate</b>는 결백을 밝혀 달라는 법정 용어입니다. 자기 자랑이 아니라 결백을 하나님의 재판에 맡기는 일입니다.' },
         { phrase: 'I wash my hands in innocence', meaning: '내가 무죄하므로 손을 씻고', nuance: '개역개정은 “내가 무죄하므로 손을 씻고 주의 제단에 두루 다니며”입니다. NIV의 <b>wash</b>는 제사 전에 손을 씻는 예식입니다. 손 씻기가 제단으로 걸어가는 순서를 만듭니다.' },
         { phrase: 'I love the house where you live, LORD', meaning: '주의 계신 집을 사랑하나이다', nuance: '개역개정은 “여호와여 내가 주의 계신 집과 주의 영광이 머무는 곳을 사랑하므로”입니다. NIV의 <b>house</b>는 성전입니다. 이 시의 자기 변호가 결국 예배에 대한 사랑으로 모입니다.' }
       ],
@@ -536,7 +536,7 @@ window.NIVGUIDE.chapters['ps'] = {
       expressions: [
         { phrase: 'Sing joyfully to the LORD', meaning: '너희 의인들아 여호와를 즐거워하며', nuance: '개역개정은 “너희 의인들아 여호와를 즐거워하며 정직한 자들이 찬양함이 마땅하도다”입니다. NIV의 <b>joyfully</b>는 소리 내어 기뻐하는 것입니다. 이 시에는 표제가 없지만 온 회중이 부르는 노래의 성격이 분명합니다.' },
         { phrase: 'By the word of the LORD the heavens were made', meaning: '여호와의 말씀으로 하늘이 지음이 되었으며', nuance: '개역개정은 “여호와의 말씀으로 하늘이 지음이 되었으며 그 만상이 그의 입 기운으로 이루었도다”입니다. NIV의 <b>word</b>는 창조의 도구입니다. 찬양의 근거가 하나님의 말씀으로 지어진 세계입니다.' },
-        { phrase: 'No king is saved by the size of his army', meaning: '큰 군대라도 능히 왕을 구원하지 못하나니', nuance: '개역개정은 “어떤 왕도 그의 군대로 구원을 받지 못하며 용사도 그의 힘으로 건지지 못하며”입니다. NIV의 <b>size</b>는 수의 많고 적음입니다. 구원이 규모의 문제가 아니라는 것을 군사 용어로 말합니다.' }
+        { phrase: 'No king is saved by the size of his army', meaning: '어떤 왕도 그의 군대로 구원을 받지 못하며', nuance: '개역개정은 “어떤 왕도 그의 군대로 구원을 받지 못하며 용사도 그의 힘으로 건지지 못하며”입니다. NIV의 <b>size</b>는 수의 많고 적음입니다. 구원이 규모의 문제가 아니라는 것을 군사 용어로 말합니다.' }
       ],
       commentary: '표제가 없는 33편은 수금과 열 줄 현악으로 새 노래를 부르라고 시작합니다. 여호와의 말씀으로 하늘이 지어졌고 만상이 입 기운으로 되었다는 창조 찬양이 이어집니다. 주는 열방의 계획을 폐하시고 자기 백성의 계획을 세우시며, 그를 하나님으로 삼은 나라가 복이 있습니다. 후반부는 왕이나 군대나 기마의 힘이 아니라 주를 경외하며 인자하심을 바라는 자를 지키신다는 고백입니다. <b>창조와 역사와 개인을 한 노래로 묶습니다</b>.',
       questions: [
@@ -794,7 +794,7 @@ window.NIVGUIDE.chapters['ps'] = {
       title: '아무도 자기를 속량할 수 없다',
       expressions: [
         { phrase: 'Hear this, all you peoples', meaning: '이 세상 모든 백성들아', nuance: '개역개정은 “만민들아 이를 들어라 세상의 거민들아 귀를 기울이라”입니다. NIV의 <b>all you peoples</b>는 지혜시가 특정 공동체에만 열리지 않음을 보여 줍니다. 부자와 가난한 자 모두가 청중입니다.' },
-        { phrase: 'No one can redeem the life of another', meaning: '사람이 결코 자기의 형제를 속량하지 못하나니', nuance: '개역개정은 “그는 결코 다른 사람의 생명을 속량할 수 없으며”입니다. NIV의 <b>redeem</b>은 값을 치러 되찾는 것입니다. 재물의 한계를 속량이라는 가장 큰 값으로 보여 줍니다.' },
+        { phrase: 'No one can redeem the life of another', meaning: '그는 결코 다른 사람의 생명을 속량할 수 없으며', nuance: '개역개정은 “그는 결코 다른 사람의 생명을 속량할 수 없으며”입니다. NIV의 <b>redeem</b>은 값을 치러 되찾는 것입니다. 재물의 한계를 속량이라는 가장 큰 값으로 보여 줍니다.' },
         { phrase: 'But God will redeem me from the realm of the dead', meaning: '그러나 하나님이 내 영혼을 스올의 권세에서 속량하시리로다', nuance: '개역개정은 “그러나 하나님이 내 영혼을 스올의 권세에서 속량하시리로다 그가 나를 받으시리로다”입니다. NIV의 <b>realm of the dead</b>는 죽음의 영역입니다. 사람이 못 하는 속량을 하나님이 하십니다.' }
       ],
       commentary: '표제는 고라 자손의 시입니다. 만민에게 귀를 기울이라고 하며 지혜와 명철을 비유와 수수께끼로 열겠다고 합니다. 인생의 날이 짧고 재물이 많아도 자기 형제의 생명을 속량할 수 없으며, 죽으면 그 모든 것이 남습니다. 부자도 지혜자도 어리석은 자도 함께 멸망합니다. 그래서 시인은 재물이 늘어날 때 두려워하지 말라고 하고, 하나님께서 자기 영혼을 속량하시고 죽음의 권세에서 받으실 것을 고백합니다. <b>부의 한계와 하나님의 속량을 대비시키는 지혜시</b>입니다.',
@@ -810,7 +810,7 @@ window.NIVGUIDE.chapters['ps'] = {
       title: '아삽의 고소, 감사로 드리는 제사',
       expressions: [
         { phrase: 'The Mighty One, God, the LORD, speaks', meaning: '전능하신 자 하나님 여호와께서 말씀하사', nuance: '개역개정은 “전능하신 자 하나님 여호와께서 말씀하사 해 돋는 데서부터 지는 데까지 세상을 부르셨도다”입니다. NIV는 세 개의 이름을 겹쳐 부릅니다. 이 시는 하나님의 법정이 열리는 장면으로 시작합니다.' },
-        { phrase: 'I have no need of a bull from your stall', meaning: '내가 네 외양간의 소를 취하지 아니하며', nuance: '개역개정은 “내가 네 외양간에 있는 소를 내게로 가져오지 아니하며”입니다. NIV의 <b>need</b>는 부족해서가 아닙니다. 제사가 하나님의 결핍을 채우는 일이 아니라는 선언입니다.' },
+        { phrase: 'I have no need of a bull from your stall', meaning: '내가 네 외양간의 소를 취하지 아니하며', nuance: '개역개정은 “내가 네 외양간의 소를 취하지 아니하며”입니다. NIV의 <b>need</b>는 부족해서가 아닙니다. 제사가 하나님의 결핍을 채우는 일이 아니라는 선언입니다.' },
         { phrase: 'call on me in the day of trouble', meaning: '환난 날에 나를 부르라', nuance: '개역개정은 “환난 날에 나를 부르라 내가 너를 건지리니 네가 나를 영화롭게 하리로다”입니다. NIV의 <b>call</b>은 곤경에서 관계로 나아가는 부름입니다. 제사 대신 부르는 마음이 요구됩니다.' }
       ],
       commentary: '표제에 아삽의 시라고 되어 있는 50편은 하나님께서 해 돋는 데서부터 지는 데까지 세상을 부르시는 장면으로 시작합니다. 백성을 향한 첫 고소는 제사에 대한 것이 아닙니다. 하나님은 숲의 짐승과 산의 소가 다 자기 것인데 무슨 소를 원하겠느냐고 하시며, 감사로 제사를 드리고 서원을 지키라고 하십니다. 이어서 악한 자에게는 율법을 입에 넣고 다니면서 형제를 지적하지 말라고 꾸짖으십니다. 마지막은 감사로 제사하는 자를 영화롭게 하신다는 약속입니다. <b>예배의 형식이 아니라 마음을 묻는 하나님의 고소</b>입니다.',
