@@ -55,6 +55,9 @@
   function bookOf(id) { for (var i = 0; i < BOOKS.length; i++) if (BOOKS[i].id === id) return BOOKS[i]; return null; }
   function bookIndex(id) { for (var i = 0; i < BOOKS.length; i++) if (BOOKS[i].id === id) return i; return -1; }
   function dataOf(id) { var d = CHAPTERS[id]; return d && d.chapters ? d : null; }
+  /* 한 권에 실제로 들어 있는 장 수 — 시편처럼 일부 장만 공개된 권을 위해 */
+  function availCount(id) { var d = dataOf(id); return d && d.chapters ? d.chapters.length : 0; }
+  function isPartial(b) { return !!b && !!dataOf(b.id) && availCount(b.id) < b.chapters; }
   function chapterOf(id, ch) {
     var d = dataOf(id);
     if (!d) return null;
@@ -65,8 +68,8 @@
   function isRead(id, ch) { return !!state.read[readKey(id, ch)]; }
   function memoOf(id, ch) { var m = state.memos[readKey(id, ch)]; return m && m.text ? m : null; }
   function readCount(id) {
-    var b = bookOf(id); if (!b) return 0; var n = 0;
-    for (var c = 1; c <= b.chapters; c++) if (isRead(id, c)) n++;
+    var n = 0, total = availCount(id);
+    for (var c = 1; c <= total; c++) if (isRead(id, c)) n++;
     return n;
   }
   function totalRead() { var n = 0; for (var k in state.read) if (state.read[k]) n++; return n; }
@@ -81,15 +84,16 @@
     return limit ? arr.slice(0, limit) : arr;
   }
   function firstUnread(id) {
-    var b = bookOf(id); if (!b) return 1;
-    for (var c = 1; c <= b.chapters; c++) if (!isRead(id, c)) return c;
+    var total = availCount(id);
+    if (!total) return 1;
+    for (var c = 1; c <= total; c++) if (!isRead(id, c)) return c;
     return 1;
   }
   function openBooks() {
     return BOOKS.filter(function (b) { return b.ready && dataOf(b.id); });
   }
   function openTotal() {
-    var n = 0; openBooks().forEach(function (b) { n += b.chapters; }); return n;
+    var n = 0; openBooks().forEach(function (b) { n += availCount(b.id); }); return n;
   }
   function openRead() {
     var n = 0; openBooks().forEach(function (b) { n += readCount(b.id); }); return n;
@@ -107,6 +111,7 @@
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr') return '창세기~역대하 14권 · ' + openTotal() + '장 해설';
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth') return '창세기~에스더 17권 · ' + openTotal() + '장 해설';
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job') return '창세기~욥기 18권 · ' + openTotal() + '장 해설';
+    if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps') return '창세기~시편 19권 · ' + openTotal() + '장 해설';
     return openLabel() + ' · ' + openTotal() + '장 해설';
   }
   function fmtDate(iso) {
@@ -239,7 +244,8 @@
       if (contBook) contCh = firstUnread(contBook.id);
     }
     var chInfo = contBook ? chapterOf(contBook.id, contCh) : null;
-    var bPct = contBook ? readCount(contBook.id) / contBook.chapters : 0;
+    var contAvail = contBook ? availCount(contBook.id) : 0;
+    var bPct = contBook ? readCount(contBook.id) / contAvail : 0;
     var daySeed = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
     var pool = [];
     openBooks().forEach(function (ob) {
@@ -257,14 +263,14 @@
         '<h1>' + esc(chInfo.title) + '</h1>' +
         '<div class="hero-ref"><b>' + esc(contBook.abbr) + ' ' + contCh + '장</b><span>NIV 핵심 표현 ' + chInfo.expressions.length + '개 · 묵상 질문 ' + chInfo.questions.length + '개</span></div>' +
         '<div class="hero-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + Math.round(bPct * 100) + '"><i style="width:' + Math.max(2, bPct * 100) + '%"></i></div>' +
-        '<div class="hero-foot"><div class="stat"><b>' + readCount(contBook.id) + '</b> / ' + contBook.chapters + '장 읽음</div>' +
+        '<div class="hero-foot"><div class="stat"><b>' + readCount(contBook.id) + '</b> / ' + contAvail + '장 읽음</div>' +
         '<a class="btn btn-light" href="#/read/' + contBook.id + '/' + contCh + '">해설 읽기' +
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></div>' +
         '</section>';
     }
     html += '<div class="stats">' +
       '<div class="stat-card"><b>' + totalRead() + '<small> / 1,189</small></b><span>읽은 장</span></div>' +
-      '<div class="stat-card"><b>' + (contBook ? readCount(contBook.id) : 0) + '<small> / ' + (contBook ? contBook.chapters : 0) + '</small></b><span>' + (contBook ? esc(contBook.ko) : '읽기') + ' 진행</span></div>' +
+      '<div class="stat-card"><b>' + (contBook ? readCount(contBook.id) : 0) + '<small> / ' + contAvail + '</small></b><span>' + (contBook ? esc(contBook.ko) : '읽기') + ' 진행</span></div>' +
       '<div class="stat-card"><b>' + memoCount() + '</b><span>묵상 메모</span></div>' +
       '</div>';
 
@@ -279,7 +285,7 @@
 
     html += '<div class="sec-head"><h2>성경 66권</h2><a class="more" href="#/books">전체 보기</a></div>' +
       '<div class="book2">' +
-      '<a class="mini-book" href="#/book/gen"><b>구약 39권</b><span>929장 · ' + esc(openLabel()) + ' ' + openTotal() + '장 열림</span><span class="bar"><i style="width:' + (openTotal() ? openRead() / openTotal() * 100 : 0) + '%"></i></span></a>' +
+      '<a class="mini-book" href="#/book/gen"><b>구약 39권</b><span>929장 · ' + openBooks().length + '권 ' + openTotal() + '장 열림</span><span class="bar"><i style="width:' + (openTotal() ? openRead() / openTotal() * 100 : 0) + '%"></i></span></a>' +
       '<a class="mini-book" href="#/books"><b>신약 27권</b><span>260장 · 준비 중</span><span class="bar"><i style="width:0%"></i></span></a>' +
       '</div>';
 
@@ -310,7 +316,7 @@
     var box = $('#viewBooks');
     var list = BOOKS;
     var html = '<div class="book-head"><div class="eyebrow">Bible Library</div><h1>성경 66권 <small>1,189장</small></h1>' +
-      '<p>구약 39권 929장 · 신약 27권 260장. 지금은 <b>' + esc(openLabel()) + ' ' + openTotal() + '장</b>의 해설이 열려 있고, 나머지 권은 순서대로 추가됩니다.</p></div>';
+      '<p>구약 39권 929장 · 신약 27권 260장. 지금은 <b>' + esc(openSubLabel()) + '</b>이 열려 있고, 나머지 권은 순서대로 추가됩니다.</p></div>';
 
     html += '<div class="seg" role="tablist" aria-label="구약 신약">' +
       '<button role="tab" data-test="old" aria-selected="' + (booksUI.testament === 'old') + '">구약<span class="n">39</span></button>' +
@@ -334,12 +340,14 @@
     items.forEach(function (b) {
       var idx = bookIndex(b.id) + 1;
       var ready = b.ready && dataOf(b.id);
+      var avail = availCount(b.id);
+      var partial = ready && avail < b.chapters;
       var rc = ready ? readCount(b.id) : 0;
       html += '<button class="row" data-book="' + b.id + '" data-ready="' + (ready ? '1' : '0') + '">' +
         '<span class="row-no">' + pad2(idx) + '</span>' +
-        '<span class="row-main"><b>' + esc(b.ko) + '</b><span>' + esc(b.en) + ' · ' + esc(b.abbr) + ' · ' + b.chapters + '장</span></span>' +
+        '<span class="row-main"><b>' + esc(b.ko) + '</b><span>' + esc(b.en) + ' · ' + esc(b.abbr) + ' · ' + b.chapters + '장' + (partial ? ' 중 ' + avail + '장 공개' : '') + '</span></span>' +
         '<span class="row-side">' +
-        (ready ? '<span class="chip' + (rc === b.chapters ? ' done' : '') + '">' + (rc === b.chapters ? rc + '/' + b.chapters : '해설 열림') + '</span>' + ring(rc / b.chapters)
+        (ready ? '<span class="chip' + (rc === avail ? ' done' : '') + '">' + (rc === avail ? rc + '/' + avail : (partial ? avail + '장 열림' : '해설 열림')) + '</span>' + ring(rc / avail)
           : '<span class="chip soon">준비 중</span>') +
         '</span></button>';
     });
@@ -367,13 +375,15 @@
   function renderChapters(b) {
     var box = $('#viewChapters');
     var d = dataOf(b.id);
+    var avail = availCount(b.id);
+    var partial = d ? avail < b.chapters : false;
     var rc = readCount(b.id);
     var html = '<div class="reader-top"><div class="crumb"><a href="#/books">성경 66권</a>' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>' +
       '<span>' + esc(b.ko) + '</span></div><div class="reader-tools">' +
       '<a class="tool" href="#/notes">내 묵상</a></div></div>';
 
-    html += '<div class="book-head"><div class="eyebrow">' + esc(b.abbrEn) + ' · ' + b.chapters + ' chapters</div>' +
+    html += '<div class="book-head"><div class="eyebrow">' + esc(b.abbrEn) + ' · ' + (partial ? avail + ' / ' + b.chapters + ' chapters' : b.chapters + ' chapters') + '</div>' +
       '<h1>' + esc(b.ko) + ' <small>' + esc(b.en) + '</small></h1>';
     if (d && d.intro) html += '<p>' + esc(d.intro) + '</p>';
     html += '<div class="book-actions">' +
@@ -382,8 +392,8 @@
       '<button class="btn btn-ghost" id="jumpLast">마지막 읽은 장</button>' +
       '</div></div>';
 
-    html += '<div class="card"><div class="sec-head" style="margin:0 0 10px"><h2>' + (d ? '장별 해설' : '준비 중') + '</h2>' +
-      '<span class="more">' + (d ? rc + ' / ' + b.chapters + '장 읽음' : '') + '</span></div>';
+    html += '<div class="card"><div class="sec-head" style="margin:0 0 10px"><h2>' + (d ? (partial ? '장별 해설 · ' + avail + '장 공개' : '장별 해설') : '준비 중') + '</h2>' +
+      '<span class="more">' + (d ? rc + ' / ' + avail + '장 읽음' : '') + '</span></div>';
 
     if (!d) {
       html += '<div class="empty"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v4.5l3 1.8"/></svg></div>' +
@@ -397,6 +407,10 @@
           '<span class="tick"></span>' + c.ch + '</a>';
       });
       html += '</div>';
+      if (partial) {
+        html += '<div class="empty" style="padding:16px 8px 4px"><b>' + (b.chapters - avail) + '장은 준비 중입니다</b>' +
+          '<p>' + esc(b.ko) + ' ' + (avail + 1) + '~' + b.chapters + '장 해설은 다음 단계에서 이어서 추가됩니다.<br>지금은 ' + avail + '장까지 열려 있습니다.</p></div>';
+      }
     }
     html += '</div>';
 
@@ -473,11 +487,14 @@
       '<span><b>' + (rd ? '읽기 완료' : '이 장 읽기 완료로 표시') + '</b><span>' + (rd ? '장 목록에 체크되어 있습니다' : '체크하면 장 목록과 진행률에 반영됩니다') + '</span></span></button>';
 
     /* pager */
+    var prevC = ch > 1 ? chapterOf(b.id, ch - 1) : null;
+    var nextC = chapterOf(b.id, ch + 1);
     html += '<nav class="pager" aria-label="이전 다음 장">';
-    if (ch > 1) html += '<a href="#/read/' + b.id + '/' + (ch - 1) + '"><span>‹ 이전 장</span><b>' + (ch - 1) + '장 · ' + esc(chapterOf(b.id, ch - 1).title) + '</b></a>';
+    if (ch > 1) html += '<a href="#/read/' + b.id + '/' + (ch - 1) + '"><span>‹ 이전 장</span><b>' + (ch - 1) + '장' + (prevC ? ' · ' + esc(prevC.title) : '') + '</b></a>';
     else html += '<a href="#/book/' + b.id + '"><span>‹ 목록</span><b>' + esc(b.ko) + ' 전체</b></a>';
-    if (ch < b.chapters) html += '<a class="next" href="#/read/' + b.id + '/' + (ch + 1) + '"><span>다음 장 ›</span><b>' + (ch + 1) + '장 · ' + esc(chapterOf(b.id, ch + 1).title) + '</b></a>';
-    else html += '<a class="next" href="#/book/' + b.id + '"><span>다음 ›</span><b>' + esc(b.ko) + ' 마침</b></a>';
+    if (nextC) html += '<a class="next" href="#/read/' + b.id + '/' + (ch + 1) + '"><span>다음 장 ›</span><b>' + (ch + 1) + '장 · ' + esc(nextC.title) + '</b></a>';
+    else if (ch < b.chapters) html += '<a class="next" href="#/book/' + b.id + '"><span>다음 ›</span><b>' + (ch + 1) + '장 준비 중</b></a>';
+    else html += '<a class="next" href="#/book/' + b.id + '"><span>다음 ›</span><b>' + esc(b.ko) + ' 마칩니다</b></a>';
     html += '</nav>';
 
     html += '<footer class="foot">NIV는 Zondervan의 저작권이 있는 번역입니다. 이 앱은 본문 전체를 수록하지 않고 핵심 표현만 짧게 인용합니다. 본문은 NIV 성경으로 직접 읽어 보세요.' +
