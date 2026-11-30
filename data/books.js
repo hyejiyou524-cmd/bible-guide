@@ -7,7 +7,7 @@
    ========================================================= */
 window.NIVGUIDE = window.NIVGUIDE || {};
 window.NIVGUIDE.chapters = window.NIVGUIDE.chapters || {};
-window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-30', version: 14 };
+window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-30', version: 15 };
 
 window.NIVGUIDE.books = [
   /* ---------- 구약 39권 ---------- */
@@ -35,9 +35,9 @@ window.NIVGUIDE.books = [
   { id:'song',  ko:'아가',         en:'Song of Songs',  abbr:'아',   abbrEn:'Song',  chapters:8,   testament:'old', ready:true,  file:'data/books/22-song-of-solomon.js' },
   { id:'isa',   ko:'이사야',       en:'Isaiah',         abbr:'사',   abbrEn:'Isa',   chapters:66,  testament:'old', ready:true,  file:'data/books/23-isaiah.js' },
   { id:'jer',   ko:'예레미야',     en:'Jeremiah',       abbr:'렘',   abbrEn:'Jer',   chapters:52,  testament:'old', ready:true,  file:'data/books/24-jeremiah.js' },
-  { id:'lam',   ko:'예레미야애가', en:'Lamentations',   abbr:'애',   abbrEn:'Lam',   chapters:5,   testament:'old', ready:false },
-  { id:'ezek',  ko:'에스겔',       en:'Ezekiel',        abbr:'겔',   abbrEn:'Ezek',  chapters:48,  testament:'old', ready:false },
-  { id:'dan',   ko:'다니엘',       en:'Daniel',         abbr:'단',   abbrEn:'Dan',   chapters:12,  testament:'old', ready:false },
+  { id:'lam',   ko:'예레미야애가', en:'Lamentations',   abbr:'애',   abbrEn:'Lam',   chapters:5,   testament:'old', ready:true,  file:'data/books/25-lamentations.js' },
+  { id:'ezek',  ko:'에스겔',       en:'Ezekiel',        abbr:'겔',   abbrEn:'Ezek',  chapters:48,  testament:'old', ready:true,  file:'data/books/26-ezekiel.js' },
+  { id:'dan',   ko:'다니엘',       en:'Daniel',         abbr:'단',   abbrEn:'Dan',   chapters:12,  testament:'old', ready:true,  file:'data/books/27-daniel.js' },
   { id:'hos',   ko:'호세아',       en:'Hosea',          abbr:'호',   abbrEn:'Hos',   chapters:14,  testament:'old', ready:false },
   { id:'joel',  ko:'요엘',         en:'Joel',           abbr:'욜',   abbrEn:'Joel',  chapters:3,   testament:'old', ready:false },
   { id:'amos',  ko:'아모스',       en:'Amos',           abbr:'암',   abbrEn:'Amos',  chapters:9,   testament:'old', ready:false },
