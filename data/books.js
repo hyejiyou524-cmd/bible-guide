@@ -7,7 +7,7 @@
    ========================================================= */
 window.NIVGUIDE = window.NIVGUIDE || {};
 window.NIVGUIDE.chapters = window.NIVGUIDE.chapters || {};
-window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-30', version: 17 };
+window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-12-01', version: 18 };
 
 window.NIVGUIDE.books = [
   /* ---------- 구약 39권 ---------- */
@@ -54,8 +54,8 @@ window.NIVGUIDE.books = [
   /* ---------- 신약 27권 ---------- */
   { id:'matt',  ko:'마태복음',     en:'Matthew',        abbr:'마',   abbrEn:'Matt',  chapters:28,  testament:'new', ready:true,  file:'data/books/40-matthew.js' },
   { id:'mark',  ko:'마가복음',     en:'Mark',           abbr:'막',   abbrEn:'Mark',  chapters:16,  testament:'new', ready:true,  file:'data/books/41-mark.js' },
-  { id:'luke',  ko:'누가복음',     en:'Luke',           abbr:'눅',   abbrEn:'Luke',  chapters:24,  testament:'new', ready:false },
-  { id:'john',  ko:'요한복음',     en:'John',           abbr:'요',   abbrEn:'John',  chapters:21,  testament:'new', ready:false },
+  { id:'luke',  ko:'누가복음',     en:'Luke',           abbr:'눅',   abbrEn:'Luke',  chapters:24,  testament:'new', ready:true,  file:'data/books/42-luke.js' },
+  { id:'john',  ko:'요한복음',     en:'John',           abbr:'요',   abbrEn:'John',  chapters:21,  testament:'new', ready:true,  file:'data/books/43-john.js' },
   { id:'acts',  ko:'사도행전',     en:'Acts',           abbr:'행',   abbrEn:'Acts',  chapters:28,  testament:'new', ready:false },
   { id:'rom',   ko:'로마서',       en:'Romans',         abbr:'롬',   abbrEn:'Rom',   chapters:16,  testament:'new', ready:false },
   { id:'1cor',  ko:'고린도전서',   en:'1 Corinthians',  abbr:'고전', abbrEn:'1 Cor', chapters:16,  testament:'new', ready:false },
