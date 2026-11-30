@@ -165,7 +165,7 @@ window.NIVGUIDE.chapters['eccl'] = {
       ch: 10,
       title: '작은 어리석음, 큰 값',
       expressions: [
-        { phrase: 'Dead flies give perfume a bad smell', meaning: '죽은 파리가 향수를 악취 나게 한다', nuance: 'NIV의 <b>a little folly</b>가 뒤에 붙듯이 작은 것이 전체를 망칩니다. 향수를 만드는 수고보다 파리 한 마리가 눈에 띄는 역설입니다.' },
+        { phrase: 'Dead flies give perfume a bad smell', meaning: '죽은 파리가 향수를 악취 나게 한다', nuance: 'NIV는 죽은 파리를 향수의 대조물로 세우고 뒤에서 <b>a little folly</b>를 같은 자리에 놓습니다. 작은 어리석음이 큰 지혜를 덮는다는 뜻입니다. 향수를 만드는 수고보다 파리 한 마리가 눈에 띄는 역설입니다.' },
         { phrase: 'If the ax is dull and its edge unsharpened, more strength is needed', meaning: '도끼가 무디어 날이 없으면 더 많은 힘이 든다', nuance: 'NIV의 <b>unsharpened</b>는 손질이 없다는 뜻입니다. 지혜는 힘을 더 들이는 대신 방식을 바꾸는 일입니다.' },
         { phrase: 'Do not revile the king even in your thoughts', meaning: '마음으로라도 왕을 저주하지 말라', nuance: 'NIV의 <b>though your thoughts</b>는 혼잣말까지도 놓지 않는 말입니다. 닫힌 방의 말도 결국 사람을 통해 들어간다는 경고입니다.' }
       ],
