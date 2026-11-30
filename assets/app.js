@@ -127,6 +127,7 @@
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos,joel,amos,obad,jonah,mic,nah,hab,zeph,hag,zech,mal,matt,mark') return '창세기~마가복음 41권 · ' + openTotal() + '장 해설';
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos,joel,amos,obad,jonah,mic,nah,hab,zeph,hag,zech,mal,matt,mark,luke') return '구약 완결 + 사복음서 중 셋 · ' + openTotal() + '장 해설';
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos,joel,amos,obad,jonah,mic,nah,hab,zeph,hag,zech,mal,matt,mark,luke,john') return '사복음서 완결 · 43권 ' + nfmt(openTotal()) + '장 해설';
+    if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos,joel,amos,obad,jonah,mic,nah,hab,zeph,hag,zech,mal,matt,mark,luke,john,acts') return '사복음서 + 사도행전 · 44권 ' + nfmt(openTotal()) + '장 해설';
     return openLabel() + ' · ' + openTotal() + '장 해설';
   }
   function fmtDate(iso) {
