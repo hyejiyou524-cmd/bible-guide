@@ -7,7 +7,7 @@
    ========================================================= */
 window.NIVGUIDE = window.NIVGUIDE || {};
 window.NIVGUIDE.chapters = window.NIVGUIDE.chapters || {};
-window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-30', version: 15 };
+window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-30', version: 16 };
 
 window.NIVGUIDE.books = [
   /* ---------- 구약 39권 ---------- */
@@ -38,18 +38,18 @@ window.NIVGUIDE.books = [
   { id:'lam',   ko:'예레미야애가', en:'Lamentations',   abbr:'애',   abbrEn:'Lam',   chapters:5,   testament:'old', ready:true,  file:'data/books/25-lamentations.js' },
   { id:'ezek',  ko:'에스겔',       en:'Ezekiel',        abbr:'겔',   abbrEn:'Ezek',  chapters:48,  testament:'old', ready:true,  file:'data/books/26-ezekiel.js' },
   { id:'dan',   ko:'다니엘',       en:'Daniel',         abbr:'단',   abbrEn:'Dan',   chapters:12,  testament:'old', ready:true,  file:'data/books/27-daniel.js' },
-  { id:'hos',   ko:'호세아',       en:'Hosea',          abbr:'호',   abbrEn:'Hos',   chapters:14,  testament:'old', ready:false },
-  { id:'joel',  ko:'요엘',         en:'Joel',           abbr:'욜',   abbrEn:'Joel',  chapters:3,   testament:'old', ready:false },
-  { id:'amos',  ko:'아모스',       en:'Amos',           abbr:'암',   abbrEn:'Amos',  chapters:9,   testament:'old', ready:false },
-  { id:'obad',  ko:'오바댜',       en:'Obadiah',        abbr:'옵',   abbrEn:'Obad',  chapters:1,   testament:'old', ready:false },
-  { id:'jonah', ko:'요나',         en:'Jonah',          abbr:'욘',   abbrEn:'Jonah', chapters:4,   testament:'old', ready:false },
-  { id:'mic',   ko:'미가',         en:'Micah',          abbr:'미',   abbrEn:'Mic',   chapters:7,   testament:'old', ready:false },
-  { id:'nah',   ko:'나훔',         en:'Nahum',          abbr:'나',   abbrEn:'Nah',   chapters:3,   testament:'old', ready:false },
-  { id:'hab',   ko:'하박국',       en:'Habakkuk',       abbr:'합',   abbrEn:'Hab',   chapters:3,   testament:'old', ready:false },
-  { id:'zeph',  ko:'스바냐',       en:'Zephaniah',      abbr:'습',   abbrEn:'Zeph',  chapters:3,   testament:'old', ready:false },
-  { id:'hag',   ko:'학개',         en:'Haggai',         abbr:'학',   abbrEn:'Hag',   chapters:2,   testament:'old', ready:false },
-  { id:'zech',  ko:'스가랴',       en:'Zechariah',      abbr:'슥',   abbrEn:'Zech',  chapters:14,  testament:'old', ready:false },
-  { id:'mal',   ko:'말라기',       en:'Malachi',        abbr:'말',   abbrEn:'Mal',   chapters:4,   testament:'old', ready:false },
+  { id:'hos',   ko:'호세아',       en:'Hosea',          abbr:'호',   abbrEn:'Hos',   chapters:14,  testament:'old', ready:true,  file:'data/books/28-hosea.js' },
+  { id:'joel',  ko:'요엘',         en:'Joel',           abbr:'욜',   abbrEn:'Joel',  chapters:3,   testament:'old', ready:true,  file:'data/books/29-joel.js' },
+  { id:'amos',  ko:'아모스',       en:'Amos',           abbr:'암',   abbrEn:'Amos',  chapters:9,   testament:'old', ready:true,  file:'data/books/30-amos.js' },
+  { id:'obad',  ko:'오바댜',       en:'Obadiah',        abbr:'옵',   abbrEn:'Obad',  chapters:1,   testament:'old', ready:true,  file:'data/books/31-obadiah.js' },
+  { id:'jonah', ko:'요나',         en:'Jonah',          abbr:'욘',   abbrEn:'Jonah', chapters:4,   testament:'old', ready:true,  file:'data/books/32-jonah.js' },
+  { id:'mic',   ko:'미가',         en:'Micah',          abbr:'미',   abbrEn:'Mic',   chapters:7,   testament:'old', ready:true,  file:'data/books/33-micah.js' },
+  { id:'nah',   ko:'나훔',         en:'Nahum',          abbr:'나',   abbrEn:'Nah',   chapters:3,   testament:'old', ready:true,  file:'data/books/34-nahum.js' },
+  { id:'hab',   ko:'하박국',       en:'Habakkuk',       abbr:'합',   abbrEn:'Hab',   chapters:3,   testament:'old', ready:true,  file:'data/books/35-habakkuk.js' },
+  { id:'zeph',  ko:'스바냐',       en:'Zephaniah',      abbr:'습',   abbrEn:'Zeph',  chapters:3,   testament:'old', ready:true,  file:'data/books/36-zephaniah.js' },
+  { id:'hag',   ko:'학개',         en:'Haggai',         abbr:'학',   abbrEn:'Hag',   chapters:2,   testament:'old', ready:true,  file:'data/books/37-haggai.js' },
+  { id:'zech',  ko:'스가랴',       en:'Zechariah',      abbr:'슥',   abbrEn:'Zech',  chapters:14,  testament:'old', ready:true,  file:'data/books/38-zechariah.js' },
+  { id:'mal',   ko:'말라기',       en:'Malachi',        abbr:'말',   abbrEn:'Mal',   chapters:4,   testament:'old', ready:true,  file:'data/books/39-malachi.js' },
 
   /* ---------- 신약 27권 ---------- */
   { id:'matt',  ko:'마태복음',     en:'Matthew',        abbr:'마',   abbrEn:'Matt',  chapters:28,  testament:'new', ready:false },

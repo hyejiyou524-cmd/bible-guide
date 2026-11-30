@@ -120,6 +120,8 @@
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam') return '창세기~예레미야애가 25권 · ' + openTotal() + '장 해설';
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek') return '창세기~에스겔 26권 · ' + openTotal() + '장 해설';
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan') return '창세기~다니엘 27권 · ' + openTotal() + '장 해설';
+    if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos') return '창세기~호세아 28권 · ' + openTotal() + '장 해설';
+    if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos,joel,amos,obad,jonah,mic,nah,hab,zeph,hag,zech,mal') return '구약 39권 완결 · ' + openTotal() + '장 해설';
     return openLabel() + ' · ' + openTotal() + '장 해설';
   }
   function fmtDate(iso) {
