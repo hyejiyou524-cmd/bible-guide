@@ -122,6 +122,8 @@
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan') return '창세기~다니엘 27권 · ' + openTotal() + '장 해설';
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos') return '창세기~호세아 28권 · ' + openTotal() + '장 해설';
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos,joel,amos,obad,jonah,mic,nah,hab,zeph,hag,zech,mal') return '구약 39권 완결 · ' + openTotal() + '장 해설';
+    if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos,joel,amos,obad,jonah,mic,nah,hab,zeph,hag,zech,mal,matt') return '구약 완결 + 마태복음 · ' + openTotal() + '장 해설';
+    if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos,joel,amos,obad,jonah,mic,nah,hab,zeph,hag,zech,mal,matt,mark') return '창세기~마가복음 41권 · ' + openTotal() + '장 해설';
     return openLabel() + ' · ' + openTotal() + '장 해설';
   }
   function fmtDate(iso) {
@@ -296,7 +298,7 @@
     html += '<div class="sec-head"><h2>성경 66권</h2><a class="more" href="#/books">전체 보기</a></div>' +
       '<div class="book2">' +
       '<a class="mini-book" href="#/book/gen"><b>구약 39권</b><span>929장 · ' + openBooks().length + '권 ' + openTotal() + '장 열림</span><span class="bar"><i style="width:' + (openTotal() ? openRead() / openTotal() * 100 : 0) + '%"></i></span></a>' +
-      '<a class="mini-book" href="#/books"><b>신약 27권</b><span>260장 · 준비 중</span><span class="bar"><i style="width:0%"></i></span></a>' +
+      '<a class="mini-book" href="#/books"><b>신약 27권</b><span>260장 · ' + (function(){ var n=0,b=0; openBooks().forEach(function(x){ if(x.testament==='new'){ b++; n+=availCount(x.id); } }); return b + '권 ' + n + '장 열림'; })() + '</span><span class="bar"><i style="width:' + (function(){ var n=0,r=0; openBooks().forEach(function(x){ if(x.testament==='new'){ n+=availCount(x.id); r+=readCount(x.id); } }); return n ? r/n*100 : 0; })() + '%"></i></span></a>' +
       '</div>';
 
     var rm = recentMemos(2);
