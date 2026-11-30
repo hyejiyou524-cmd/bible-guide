@@ -7,7 +7,7 @@
    ========================================================= */
 window.NIVGUIDE = window.NIVGUIDE || {};
 window.NIVGUIDE.chapters = window.NIVGUIDE.chapters || {};
-window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-29', version: 11 };
+window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-11-30', version: 12 };
 
 window.NIVGUIDE.books = [
   /* ---------- 구약 39권 ---------- */
@@ -30,9 +30,9 @@ window.NIVGUIDE.books = [
   { id:'esth',  ko:'에스더',       en:'Esther',         abbr:'에',   abbrEn:'Esth',  chapters:10,  testament:'old', ready:true,  file:'data/books/17-esther.js' },
   { id:'job',   ko:'욥기',         en:'Job',            abbr:'욥',   abbrEn:'Job',   chapters:42,  testament:'old', ready:true,  file:'data/books/18-job.js' },
   { id:'ps',    ko:'시편',         en:'Psalms',         abbr:'시',   abbrEn:'Ps',    chapters:150, testament:'old', ready:true,  file:'data/books/19-psalms.js' },
-  { id:'prov',  ko:'잠언',         en:'Proverbs',       abbr:'잠',   abbrEn:'Prov',  chapters:31,  testament:'old', ready:false },
-  { id:'eccl',  ko:'전도서',       en:'Ecclesiastes',   abbr:'전',   abbrEn:'Eccl',  chapters:12,  testament:'old', ready:false },
-  { id:'song',  ko:'아가',         en:'Song of Songs',  abbr:'아',   abbrEn:'Song',  chapters:8,   testament:'old', ready:false },
+  { id:'prov',  ko:'잠언',         en:'Proverbs',       abbr:'잠',   abbrEn:'Prov',  chapters:31,  testament:'old', ready:true,  file:'data/books/20-proverbs.js' },
+  { id:'eccl',  ko:'전도서',       en:'Ecclesiastes',   abbr:'전',   abbrEn:'Eccl',  chapters:12,  testament:'old', ready:true,  file:'data/books/21-ecclesiastes.js' },
+  { id:'song',  ko:'아가',         en:'Song of Songs',  abbr:'아',   abbrEn:'Song',  chapters:8,   testament:'old', ready:true,  file:'data/books/22-song-of-solomon.js' },
   { id:'isa',   ko:'이사야',       en:'Isaiah',         abbr:'사',   abbrEn:'Isa',   chapters:66,  testament:'old', ready:false },
   { id:'jer',   ko:'예레미야',     en:'Jeremiah',       abbr:'렘',   abbrEn:'Jer',   chapters:52,  testament:'old', ready:false },
   { id:'lam',   ko:'예레미야애가', en:'Lamentations',   abbr:'애',   abbrEn:'Lam',   chapters:5,   testament:'old', ready:false },
