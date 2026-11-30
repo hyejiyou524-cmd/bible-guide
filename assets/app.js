@@ -115,6 +115,7 @@
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov') return '창세기~잠언 20권 · ' + openTotal() + '장 해설';
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl') return '창세기~전도서 21권 · ' + openTotal() + '장 해설';
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song') return '창세기~아가 22권 · ' + openTotal() + '장 해설';
+    if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa') return '창세기~이사야 23권 · ' + openTotal() + '장 해설';
     return openLabel() + ' · ' + openTotal() + '장 해설';
   }
   function fmtDate(iso) {
