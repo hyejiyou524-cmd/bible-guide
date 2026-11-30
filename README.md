@@ -169,6 +169,8 @@ cd /workspace
 python3 deploy/bible-niv-guide/dev/verify_mobile.py   # 모바일 전수 검사, 스크린샷은 /tmp/niv-verify
 python3 deploy/bible-niv-guide/dev/check_data.py      # 데이터만 빠르게 전수 점검
 python3 deploy/bible-niv-guide/dev/screenshots.py      # preview/*.png 재생성
+python3 deploy/bible-niv-guide/dev/screenshots_nt.py   # 마태·마가 preview 재생성
+python3 deploy/bible-niv-guide/dev/live_check_nt.py    # 라이브 사이트에서 마태·마가 확인
 ```
 
 검사 항목: 66권 · 1,189장 합계, 41권 973장 데이터 완결성(2~3개 표현·해설 길이 220~350자·질문 1~4개·모든 질문의 `(책 장:절)` 구절 표시), 66권/장 목록, 검색, 읽기 체크·메모 저장 및 새로고침 후 유지, 테마·다크·글자 크기, 시편 150편·잠언 31장·전도서 12장·아가 8장·이사야 66장·예레미야 52장·예레미야애가 5장·에스겔 48장·다니엘 12장, 소선지서 12권 67장(호세아~말라기) 완결, 신약 첫 두 권(마태복음 28장·마가복음 16장) — 칸 수·설명 노트 없음·마지막 장 다음은 해당 권 목록·질문 구절 표시·해설 굵은 글씨 렌더·가로 스크롤 없음, 가로 스크롤 없음, 콘솔 오류 없음.
