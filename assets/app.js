@@ -323,7 +323,7 @@
     html += '<footer class="foot">' +
       '<b>성경 가이드</b> — NIV 성경을 읽으며 보는 장별 해설입니다. 본문 전체를 수록하지 않고, 각 장의 핵심 영어 표현만 짧게 인용해 뉘앙스를 풀어 드립니다.<br>' +
       'NIV는 Zondervan의 저작권이 있는 번역입니다. 본문은 본인의 NIV 성경이나 성경 앱으로 읽어 주세요.<br>' +
-      '읽기 체크와 묵상 메모는 이 기기의 브라우저 저장소(localStorage)에만 저장됩니다.' +
+      '읽기 체크와 묵상 메모는 이 기기의 브라우저에 자동으로 저장되며, 다른 기기와는 공유되지 않습니다.' +
       '</footer>';
 
     box.innerHTML = html;
@@ -494,7 +494,9 @@
     /* questions */
     html += '<section class="block"><div class="block-h"><span class="k">묵상 질문</span><span class="line"></span></div><ul class="qlist">';
     c.questions.forEach(function (q, i) {
-      html += '<li><span class="n">' + (i + 1) + '</span><p>' + esc(q) + '</p></li>';
+      var mr = /^\(([^)]+)\)\s*/.exec(q), ref = mr ? mr[1] : '', body = mr ? q.slice(mr[0].length) : q;
+      html += '<li><span class="n">' + (i + 1) + '</span><p>' +
+        (ref ? '<span class="qref">(' + esc(ref) + ')</span>' : '') + esc(body) + '</p></li>';
     });
     html += '</ul></section>';
 
@@ -592,7 +594,7 @@
       });
       html += '</div></div>';
     }
-    html += '<footer class="foot">메모는 이 기기의 <b>localStorage</b> 키 <b>bible-niv-guide:v1</b>에 저장됩니다. 브라우저 기록을 지우면 함께 사라집니다.</footer>';
+    html += '<footer class="foot">메모는 이 기기의 브라우저에 자동으로 저장됩니다. 브라우저 기록을 지우면 함께 사라집니다.</footer>';
     box.innerHTML = html;
   }
 

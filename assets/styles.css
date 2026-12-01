@@ -433,6 +433,12 @@ main{ max-width:var(--maxw); margin:0 auto; padding:14px 16px 8px; }
   font-size:10.5px; font-weight:800;
 }
 .qlist p{ font-size:calc(var(--fs-read) - 3px); line-height:1.78; color:var(--text-2); letter-spacing:-.012em; }
+.qlist .qref{
+  display:inline-block; margin-right:5px; padding:1px 6px 2px;
+  border-radius:6px; background:var(--accent-soft); color:var(--accent);
+  font-size:calc(var(--fs-read) - 6px); font-weight:800; letter-spacing:0;
+  white-space:nowrap; vertical-align:1px;
+}
 
 /* memo */
 .memo-wrap{ position:relative; }
