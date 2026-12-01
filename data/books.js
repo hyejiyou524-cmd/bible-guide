@@ -7,7 +7,7 @@
    ========================================================= */
 window.NIVGUIDE = window.NIVGUIDE || {};
 window.NIVGUIDE.chapters = window.NIVGUIDE.chapters || {};
-window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-12-01', version: 20 };
+window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-12-01', version: 21 };
 
 window.NIVGUIDE.books = [
   /* ---------- 구약 39권 ---------- */
@@ -60,12 +60,12 @@ window.NIVGUIDE.books = [
   { id:'rom',   ko:'로마서',       en:'Romans',         abbr:'롬',   abbrEn:'Rom',   chapters:16,  testament:'new', ready:true,  file:'data/books/45-romans.js' },
   { id:'1cor',  ko:'고린도전서',   en:'1 Corinthians',  abbr:'고전', abbrEn:'1 Cor', chapters:16,  testament:'new', ready:true,  file:'data/books/46-1corinthians.js' },
   { id:'2cor',  ko:'고린도후서',   en:'2 Corinthians',  abbr:'고후', abbrEn:'2 Cor', chapters:13,  testament:'new', ready:true,  file:'data/books/47-2corinthians.js' },
-  { id:'gal',   ko:'갈라디아서',   en:'Galatians',      abbr:'갈',   abbrEn:'Gal',   chapters:6,   testament:'new', ready:false },
-  { id:'eph',   ko:'에베소서',     en:'Ephesians',      abbr:'엡',   abbrEn:'Eph',   chapters:6,   testament:'new', ready:false },
-  { id:'phil',  ko:'빌립보서',     en:'Philippians',    abbr:'빌',   abbrEn:'Phil',  chapters:4,   testament:'new', ready:false },
-  { id:'col',   ko:'골로새서',     en:'Colossians',     abbr:'골',   abbrEn:'Col',   chapters:4,   testament:'new', ready:false },
-  { id:'1thess',ko:'데살로니가전서',en:'1 Thessalonians',abbr:'살전',abbrEn:'1 Thess',chapters:5,  testament:'new', ready:false },
-  { id:'2thess',ko:'데살로니가후서',en:'2 Thessalonians',abbr:'살후',abbrEn:'2 Thess',chapters:3,  testament:'new', ready:false },
+  { id:'gal',   ko:'갈라디아서',   en:'Galatians',      abbr:'갈',   abbrEn:'Gal',   chapters:6,   testament:'new', ready:true,  file:'data/books/48-galatians.js' },
+  { id:'eph',   ko:'에베소서',     en:'Ephesians',      abbr:'엡',   abbrEn:'Eph',   chapters:6,   testament:'new', ready:true,  file:'data/books/49-ephesians.js' },
+  { id:'phil',  ko:'빌립보서',     en:'Philippians',    abbr:'빌',   abbrEn:'Phil',  chapters:4,   testament:'new', ready:true,  file:'data/books/50-philippians.js' },
+  { id:'col',   ko:'골로새서',     en:'Colossians',     abbr:'골',   abbrEn:'Col',   chapters:4,   testament:'new', ready:true,  file:'data/books/51-colossians.js' },
+  { id:'1thess',ko:'데살로니가전서',en:'1 Thessalonians',abbr:'살전',abbrEn:'1 Thess',chapters:5,  testament:'new', ready:true,  file:'data/books/52-1thessalonians.js' },
+  { id:'2thess',ko:'데살로니가후서',en:'2 Thessalonians',abbr:'살후',abbrEn:'2 Thess',chapters:3,  testament:'new', ready:true,  file:'data/books/53-2thessalonians.js' },
   { id:'1tim',  ko:'디모데전서',   en:'1 Timothy',      abbr:'딤전', abbrEn:'1 Tim', chapters:6,   testament:'new', ready:false },
   { id:'2tim',  ko:'디모데후서',   en:'2 Timothy',      abbr:'딤후', abbrEn:'2 Tim', chapters:4,   testament:'new', ready:false },
   { id:'titus', ko:'디도서',       en:'Titus',          abbr:'딛',   abbrEn:'Titus', chapters:3,   testament:'new', ready:false },
