@@ -195,6 +195,8 @@
     var i = FS.indexOf(state.fs);
     state.fs = FS[(i + 1) % FS.length];
     applyTheme(); save();
+    var btn = $('#fsBtn');
+    if (btn && btn.lastChild && btn.lastChild.nodeType === 3) btn.lastChild.nodeValue = FS_LABEL[state.fs];
     toast('글자 크기 · ' + FS_LABEL[state.fs]);
     return state.fs;
   }
