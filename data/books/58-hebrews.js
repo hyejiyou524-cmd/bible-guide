@@ -171,7 +171,7 @@ window.NIVGUIDE.chapters['heb'] = {
         {
           phrase: 'inherit what has been promised',
           meaning: '약속하신 것을 유업으로 받으려',
-          nuance: '<b>inherit</b>은 수고로 벌어서 사는 것이 아니라 자녀로서 물려받는 일입니다. 그러므로 필요한 것은 오랜 인내이며, 이 인내조차 기다림의 저력이 됩니다.'
+          nuance: '<b>inherit</b>은 수고로 벌어서 사는 것이 아니라 자녀로서 물려받는 일입니다. 그러므로 필요한 것은 짧은 열심이 아니라 오랜 인내입니다.'
         }
       ],
       commentary: '저자는 그리스도의 도의 초보를 버리고 완전한 데로 나아가자고 초대합니다. 여러 기초가 다시 놓이지 않아도 된다는 뜻입니다. 이어 한 번 빛을 받고 성령에 참여하며 하나님의 선한 말씀을 맛본 자들이 다시 회개할 수 없는 경우가 있다고 경고합니다. 그러나 저자는 더 나은 것을 확신합니다. 하나님은 불의하지 않으셔서 <b>사랑의 수고를 잊지 않으십니다</b>. 그리고 아브라함에게 맹세하신 약속을 기억하게 합니다. 서로에게 그 같은 근면을 보이고, 믿음과 오래 참음으로 약속을 유업으로 받으라고 권합니다.',
@@ -305,7 +305,7 @@ window.NIVGUIDE.chapters['heb'] = {
         {
           phrase: 'confidence in what we hope for',
           meaning: '바라는 것들의 실상',
-          nuance: '<b>confidence</b>는 확신입니다. 바라는 것이 아직 손에 없는데 확신이 있다는 모순을 믿음은 버티고 또한 산 판에 놓습니다. 이 문장 하나에 이 장 전체의 성격이 담겨 있습니다.'
+          nuance: '<b>confidence</b>는 확신입니다. 바라는 것이 아직 손에 없는데도 확신이 있다는 것이 믿음의 모순입니다. 이 문장 하나에 이 장 전체의 성격이 담겨 있습니다.'
         },
         {
           phrase: 'he obeyed and went, even though he did not know where he was going',
