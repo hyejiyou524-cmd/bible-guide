@@ -7,7 +7,7 @@
    ========================================================= */
 window.NIVGUIDE = window.NIVGUIDE || {};
 window.NIVGUIDE.chapters = window.NIVGUIDE.chapters || {};
-window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-12-01', version: 22 };
+window.NIVGUIDE.meta = { totalChapters: 1189, updated: '2026-12-01', version: 23 };
 
 window.NIVGUIDE.books = [
   /* ---------- 구약 39권 ---------- */
@@ -72,11 +72,11 @@ window.NIVGUIDE.books = [
   { id:'phlm',  ko:'빌레몬서',     en:'Philemon',       abbr:'몬',   abbrEn:'Phlm',  chapters:1,   testament:'new', ready:true, file:'data/books/57-philemon.js' },
   { id:'heb',   ko:'히브리서',     en:'Hebrews',        abbr:'히',   abbrEn:'Heb',   chapters:13,  testament:'new', ready:true, file:'data/books/58-hebrews.js' },
   { id:'jas',   ko:'야고보서',     en:'James',          abbr:'약',   abbrEn:'Jas',   chapters:5,   testament:'new', ready:true, file:'data/books/59-james.js' },
-  { id:'1pet',  ko:'베드로전서',   en:'1 Peter',        abbr:'벧전', abbrEn:'1 Pet', chapters:5,   testament:'new', ready:false },
-  { id:'2pet',  ko:'베드로후서',   en:'2 Peter',        abbr:'벧후', abbrEn:'2 Pet', chapters:3,   testament:'new', ready:false },
-  { id:'1john', ko:'요한일서',     en:'1 John',         abbr:'요일', abbrEn:'1 John',chapters:5,   testament:'new', ready:false },
-  { id:'2john', ko:'요한이서',     en:'2 John',         abbr:'요이', abbrEn:'2 John',chapters:1,   testament:'new', ready:false },
-  { id:'3john', ko:'요한삼서',     en:'3 John',         abbr:'요삼', abbrEn:'3 John',chapters:1,   testament:'new', ready:false },
-  { id:'jude',  ko:'유다서',       en:'Jude',           abbr:'유',   abbrEn:'Jude',  chapters:1,   testament:'new', ready:false },
-  { id:'rev',   ko:'요한계시록',   en:'Revelation',     abbr:'계',   abbrEn:'Rev',   chapters:22,  testament:'new', ready:false }
+  { id:'1pet',  ko:'베드로전서',   en:'1 Peter',        abbr:'벧전', abbrEn:'1 Pet', chapters:5,   testament:'new', ready:true, file:'data/books/60-1peter.js' },
+  { id:'2pet',  ko:'베드로후서',   en:'2 Peter',        abbr:'벧후', abbrEn:'2 Pet', chapters:3,   testament:'new', ready:true, file:'data/books/61-2peter.js' },
+  { id:'1john', ko:'요한일서',     en:'1 John',         abbr:'요일', abbrEn:'1 John',chapters:5,   testament:'new', ready:true, file:'data/books/62-1john.js' },
+  { id:'2john', ko:'요한이서',     en:'2 John',         abbr:'요이', abbrEn:'2 John',chapters:1,   testament:'new', ready:true, file:'data/books/63-2john.js' },
+  { id:'3john', ko:'요한삼서',     en:'3 John',         abbr:'요삼', abbrEn:'3 John',chapters:1,   testament:'new', ready:true, file:'data/books/64-3john.js' },
+  { id:'jude',  ko:'유다서',       en:'Jude',           abbr:'유',   abbrEn:'Jude',  chapters:1,   testament:'new', ready:true, file:'data/books/65-jude.js' },
+  { id:'rev',   ko:'요한계시록',   en:'Revelation',     abbr:'계',   abbrEn:'Rev',   chapters:22,  testament:'new', ready:true, file:'data/books/66-revelation.js' }
 ];

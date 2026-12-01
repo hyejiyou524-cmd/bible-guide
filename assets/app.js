@@ -128,7 +128,7 @@
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos,joel,amos,obad,jonah,mic,nah,hab,zeph,hag,zech,mal,matt,mark,luke') return '구약 완결 + 사복음서 중 셋 · ' + openTotal() + '장 해설';
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos,joel,amos,obad,jonah,mic,nah,hab,zeph,hag,zech,mal,matt,mark,luke,john') return '사복음서 완결 · 43권 ' + nfmt(openTotal()) + '장 해설';
     if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos,joel,amos,obad,jonah,mic,nah,hab,zeph,hag,zech,mal,matt,mark,luke,john,acts') return '사복음서 + 사도행전 · 44권 ' + nfmt(openTotal()) + '장 해설';
-    if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos,joel,amos,obad,jonah,mic,nah,hab,zeph,hag,zech,mal,matt,mark,luke,john,acts,rom,1cor,2cor,gal,eph,phil,col,1thess,2thess,1tim,2tim,titus,phlm,heb,jas') return '창세기~야고보서 59권 · ' + nfmt(openTotal()) + '장';
+    if (ob === 'gen,exod,lev,num,deut,josh,judg,ruth,1sam,2sam,1kgs,2kgs,1chr,2chr,ezra,neh,esth,job,ps,prov,eccl,song,isa,jer,lam,ezek,dan,hos,joel,amos,obad,jonah,mic,nah,hab,zeph,hag,zech,mal,matt,mark,luke,john,acts,rom,1cor,2cor,gal,eph,phil,col,1thess,2thess,1tim,2tim,titus,phlm,heb,jas,1pet,2pet,1john,2john,3john,jude,rev') return '창세기~요한계시록 66권 · ' + nfmt(openTotal()) + '장';
     return openLabel() + ' · ' + openTotal() + '장 해설';
   }
   function fmtDate(iso) {
@@ -302,8 +302,8 @@
 
     html += '<div class="sec-head"><h2>성경 66권</h2><a class="more" href="#/books">전체 보기</a></div>' +
       '<div class="book2">' +
-      '<a class="mini-book" href="#/book/gen"><b>구약 39권</b><span>929장 · ' + openBooks().length + '권 ' + openTotal() + '장 열림</span><span class="bar"><i style="width:' + (openTotal() ? openRead() / openTotal() * 100 : 0) + '%"></i></span></a>' +
-      '<a class="mini-book" href="#/books"><b>신약 27권</b><span>260장 · ' + (function(){ var n=0,b=0; openBooks().forEach(function(x){ if(x.testament==='new'){ b++; n+=availCount(x.id); } }); return b + '권 ' + n + '장 열림'; })() + '</span><span class="bar"><i style="width:' + (function(){ var n=0,r=0; openBooks().forEach(function(x){ if(x.testament==='new'){ n+=availCount(x.id); r+=readCount(x.id); } }); return n ? r/n*100 : 0; })() + '%"></i></span></a>' +
+      '<a class="mini-book" href="#/book/gen"><b>구약 39권</b><span>929장 · ' + (function(){ var n=0,b=0; openBooks().forEach(function(x){ if(x.testament==='old'){ b++; n+=availCount(x.id); } }); return (b===39 && n===929) ? '39권 완결' : b + '권 ' + n + '장 열림'; })() + '</span><span class="bar"><i style="width:' + (openTotal() ? openRead() / openTotal() * 100 : 0) + '%"></i></span></a>' +
+      '<a class="mini-book" href="#/books"><b>신약 27권</b><span>260장 · ' + (function(){ var n=0,b=0; openBooks().forEach(function(x){ if(x.testament==='new'){ b++; n+=availCount(x.id); } }); return (b===27 && n===260) ? '27권 완결' : b + '권 ' + n + '장 열림'; })() + '</span><span class="bar"><i style="width:' + (function(){ var n=0,r=0; openBooks().forEach(function(x){ if(x.testament==='new'){ n+=availCount(x.id); r+=readCount(x.id); } }); return n ? r/n*100 : 0; })() + '%"></i></span></a>' +
       '</div>';
 
     var rm = recentMemos(2);
@@ -332,8 +332,11 @@
   function renderBooks() {
     var box = $('#viewBooks');
     var list = BOOKS;
+    var allOpen = openBooks().length === BOOKS.length;
     var html = '<div class="book-head"><div class="eyebrow">Bible Library</div><h1>성경 66권 <small>1,189장</small></h1>' +
-      '<p>구약 39권 929장 · 신약 27권 260장. 지금은 <b>' + esc(openSubLabel()) + '</b>이 열려 있고, 나머지 권은 순서대로 추가됩니다.</p></div>';
+      '<p>구약 39권 929장 · 신약 27권 260장. ' + (allOpen
+        ? '<b>창세기~요한계시록 66권 1,189장</b>이 모두 열려 있습니다.'
+        : '지금은 <b>' + esc(openSubLabel()) + '</b>이 열려 있고, 나머지 권은 순서대로 추가됩니다.') + '</p></div>';
 
     html += '<div class="seg" role="tablist" aria-label="구약 신약">' +
       '<button role="tab" data-test="old" aria-selected="' + (booksUI.testament === 'old') + '">구약<span class="n">39</span></button>' +
